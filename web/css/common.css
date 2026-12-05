@@ -1,1 +1,128 @@
+/* === FONTS USED ACROSS THE WEBSITE === */
 @import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* === BOX SIZING === */
+/* Makes padding and borders count as part of an element's set width and height. */
+* {
+    box-sizing: border-box;
+}
+
+/* === ROOT VARIABLES === */
+/* Reuse these values with var(--name), e.g. color: var(--accent-color); */
+:root {
+    /* font families */
+
+    --font-heading: "Cormorant", serif;
+    /*Heading, Title, Text, Button, Hyperlink, (most of the text)*/
+
+    --font-paragraph: "Jost", sans-serif;
+    /*Paragraph & reviewer-description*/
+}
+
+/* === BASIC PAGE RESET === */
+/* Removes browser-default spacing so each page starts consistently. */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* === SHARED TEXT STYLES === */
+body {
+    font-family: var(--font-heading);
+    font-weight: 400;
+}
+
+h1 {
+    font-size: 70px;
+    line-height: 85px;
+}
+
+.title-quote {}
+
+.title-animation {}
+
+.title-bg {
+    font-size: 229px;
+    line-height: 217px;
+}
+
+h2 {
+    font-size: 57px;
+    line-height: 57px;
+}
+
+.title-main {}
+
+.title-banner {}
+
+.review-banner {}
+
+.title-booking {
+    font-size: 47px;
+    line-height: 47px;
+}
+
+h3 {
+    font-size: 35px;
+    line-height: 35px;
+}
+
+.title-section {}
+
+h4 {
+    font-size: 23px;
+    line-height: 25px;
+}
+
+.sub-title {}
+
+.review-text {}
+
+h5 {
+    font-size: 19px;
+    line-height: 21px;
+}
+
+.title-footer {}
+
+.title-inquiry {}
+
+.hypelink-text {}
+
+.reviewer-name {}
+
+h6 {
+    font-size: 14px;
+    line-height: 14px;
+    letter-spacing: 1.7px;
+}
+
+.eyebrow-heading {}
+
+.eyebrow-booking {}
+
+.text-button {
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: 1.3px;
+}
+
+p {
+    font-family: var(--font-paragraph);
+    font-size: 17px;
+    line-height: 26px;
+}
+
+.reviewer-decription {
+    font-size: 15px;
+    line-height: 20px;
+}
+
+.nav-text,
+.nav-selected {
+    font-family: var(--font-heading);
+    font-size: 14px;
+    line-height: 14px;
+    letter-spacing: 1.12px;
+}
