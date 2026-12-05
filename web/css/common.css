@@ -126,3 +126,101 @@ p {
     line-height: 14px;
     letter-spacing: 1.12px;
 }
+
+/* Tablet Dimension */
+
+@media (max-width: 1280px) {
+
+    /* === SHARED TEXT STYLES === */
+    h1 {
+        font-size: 50px;
+        line-height: 60px;
+    }
+
+    .title-bg {
+        font-size: 200px;
+        line-height: 180px;
+    }
+
+    h2 {
+        font-size: 45px;
+        line-height: 45px;
+    }
+
+    .title-booking {
+        font-size: 36px;
+        line-height: 36px;
+    }
+
+    h3 {
+        font-size: 28px;
+        line-height: 28px;
+    }
+
+    h4 {
+        font-size: 20px;
+        line-height: 22px;
+    }
+
+    h5 {
+        font-size: 18px;
+        line-height: 20px;
+    }
+
+    /* all h6 no changes*/
+
+    /* paragraph & reviewer-description no changes*/
+
+    .nav-text,
+    .nav-selected {
+        font-family: var(--font-heading);
+        font-size: 23px;
+        line-height: 28px;
+        /*same letter-spacing*/
+    }
+}
+
+/* Mobile Dimension */
+
+@media (max-width: 766px) {
+
+    /* === SHARED TEXT STYLES === */
+    h1 {
+        font-size: 35px;
+        line-height: 42px;
+    }
+
+    .title-bg {
+        font-size: 120px;
+        line-height: 108px;
+    }
+
+    h2 {
+        font-size: 36px;
+        line-height: 36px;
+    }
+
+    .title-booking {
+        font-size: 31px;
+        line-height: 31px;
+    }
+
+    h3 {
+        font-size: 26px;
+        line-height: 26px;
+    }
+
+    h4 {
+        font-size: 19px;
+        line-height: 21px;
+    }
+
+    h5 {
+        font-size: 17px;
+        line-height: 19px;
+    }
+
+    /* all h6 no changes*/
+
+    /* paragraph no changes*/
+}
