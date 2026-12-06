@@ -10,13 +10,83 @@
 /* === ROOT VARIABLES === */
 /* Reuse these values with var(--name), e.g. color: var(--accent-color); */
 :root {
-    /* font families */
 
+    /* ==font families== */
     --font-heading: "Cormorant", serif;
     /*Heading, Title, Text, Button, Hyperlink, (most of the text)*/
 
     --font-paragraph: "Jost", sans-serif;
     /*Paragraph & reviewer-description*/
+
+
+    /* ==Text Colors== */
+
+    /* Titles */
+    --title-main: #FEF4D9;
+    --title-quote: #FEF4D9;
+    --title-section: #FEF4D9;
+    --title-banner: #FEF4D9;
+    --title-footer: #FEF4D9;
+    --title-booking: #1F242E;
+    --title-bg: #0B1315;
+    --title-animation: #0B1315;
+    --sub-title: #FEF4D9;
+    --title-inquiry: #93918B;
+
+    /* Eyebrows & Paragraph */
+    --eyebrow-heading: #FEF4D9;
+    --eyebrow-booking: #1F242E;
+    --paragraph-color: #93918B;
+
+    /* Reviews */
+    --review-banner-text: #FEF4D9;
+    --reviewer-name: #FEF4D9;
+    --review-text: #FEF4D9;
+
+
+
+    /* Hyperlink */
+    --hyperlink-text: #93918B;
+
+    /* ==NAVIGATION== */
+    --nav-text: #FEF4D9;
+    --nav-btn-text: #FEF4D9;
+    --nav-selected-page: #93918B;
+    --nav-btn-background-hover: #ED8A19;
+    --nav-btn-background-hover: #E57E09;
+
+    /* ==Text Field== */
+    --textfield-text: #E5E7DE;
+    --textfield-background: #E5E7DE;
+    --textfield-border: #E5E7DE;
+
+
+    /* ==BACKGROUND COLORS== */
+    --background-color: #0B1315;
+    --background-color-secondary: #131E21;
+    --background-color-section: #131E21;
+    --background-color-banner: #131E21;
+    --background-color-footer: #131E21;
+    --background-color-hamburger: #131E21;
+    --background-color-promo: #241818;
+
+
+    /* ==BUTTONS== */
+
+    /* Text Button, Text that is a button */
+    --textbutton: #FEF4D9;
+
+    /* Common Button */
+    --btn-common-text: #FEF4D9;
+    --btn-common-background: #C19878;
+    --btn-common-background-hover: #BB8C68;
+
+
+    /* Inverse Button */
+    --btn-inverse-text: #FEF4D9;
+    --btn-inverse-background: #101A1C;
+    --btn-inverse-background-hover: #FEF4D9;
+
 }
 
 /* === BASIC PAGE RESET === */
@@ -31,6 +101,7 @@
 body {
     font-family: var(--font-heading);
     font-weight: 400;
+
 }
 
 h1 {
@@ -56,7 +127,7 @@ h2 {
 
 .title-banner {}
 
-.review-banner {}
+.review-banner-text {}
 
 .title-booking {
     font-size: 47px;
@@ -88,7 +159,7 @@ h5 {
 
 .title-inquiry {}
 
-.hypelink-text {}
+.hyperlink-text {}
 
 .reviewer-name {}
 
@@ -102,7 +173,7 @@ h6 {
 
 .eyebrow-booking {}
 
-.text-button {
+.textbutton {
     font-size: 16px;
     line-height: 16px;
     letter-spacing: 1.3px;
@@ -112,6 +183,7 @@ p {
     font-family: var(--font-paragraph);
     font-size: 17px;
     line-height: 26px;
+    color: var(--paragraph-color);
 }
 
 .reviewer-decription {
@@ -120,7 +192,7 @@ p {
 }
 
 .nav-text,
-.nav-selected {
+.nav-selected-page {
     font-family: var(--font-heading);
     font-size: 14px;
     line-height: 14px;
