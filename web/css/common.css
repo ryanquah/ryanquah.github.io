@@ -52,7 +52,7 @@
     --nav-text: #FEF4D9;
     --nav-btn-text: #FEF4D9;
     --nav-selected-page: #93918B;
-    --nav-btn-background-hover: #ED8A19;
+    --nav-btn-background-normal: #ED8A19;
     --nav-btn-background-hover: #E57E09;
 
     /* ==Text Field== */
@@ -109,9 +109,13 @@ h1 {
     line-height: 85px;
 }
 
-.title-quote {}
+.title-quote {
+    color: var(--title-quote);
+}
 
-.title-animation {}
+.title-animation {
+    color: var(--title-animation);
+}
 
 .title-bg {
     font-size: 229px;
@@ -123,13 +127,20 @@ h2 {
     line-height: 57px;
 }
 
-.title-main {}
+.title-main {
+    color: var(--title-main);
+}
 
-.title-banner {}
+.title-banner {
+    color: var(--title-banner);
+}
 
-.review-banner-text {}
+.review-banner-text {
+    color: var(--review-banner-text);
+}
 
 .title-booking {
+    color: var(--title-booking);
     font-size: 47px;
     line-height: 47px;
 }
@@ -139,29 +150,43 @@ h3 {
     line-height: 35px;
 }
 
-.title-section {}
+.title-section {
+    color: var(--title-section);
+}
 
 h4 {
     font-size: 23px;
     line-height: 25px;
 }
 
-.sub-title {}
+.sub-title {
+    color: var(--sub-title);
+}
 
-.review-text {}
+.review-text {
+    color: var(--review-text);
+}
 
 h5 {
     font-size: 19px;
     line-height: 21px;
 }
 
-.title-footer {}
+.title-footer {
+    color: var(--title-footer);
+}
 
-.title-inquiry {}
+.title-inquiry {
+    color: var(--title-inquiry);
+}
 
-.hyperlink-text {}
+.hyperlink-text {
+    color: var(--hyperlink-text);
+}
 
-.reviewer-name {}
+.reviewer-name {
+    color: var(--reviewer-name);
+}
 
 h6 {
     font-size: 14px;
@@ -169,17 +194,23 @@ h6 {
     letter-spacing: 1.7px;
 }
 
-.eyebrow-heading {}
+.eyebrow-heading {
+    color: var(--eyebrow-heading);
+}
 
-.eyebrow-booking {}
+.eyebrow-booking {
+    color: var(--eyebrow-booking);
+}
 
 .textbutton {
+    color: var(--textbutton);
     font-size: 16px;
     line-height: 16px;
     letter-spacing: 1.3px;
 }
 
 p {
+    color: var(--paragraph-color);
     font-family: var(--font-paragraph);
     font-size: 17px;
     line-height: 26px;
@@ -187,8 +218,16 @@ p {
 }
 
 .reviewer-decription {
-    font-size: 15px;
+    color: var(--revewer) font-size: 15px;
     line-height: 20px;
+}
+
+.nav-text {
+    color: var(--nav-text);
+}
+
+.nav-selected-page {
+    color: var(--nav-selected-page);
 }
 
 .nav-text,
@@ -244,7 +283,7 @@ p {
     /* paragraph & reviewer-description no changes*/
 
     .nav-text,
-    .nav-selected {
+    .nav-selected-page {
         font-family: var(--font-heading);
         font-size: 23px;
         line-height: 28px;
