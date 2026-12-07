@@ -41,7 +41,7 @@
     /* Reviews */
     --review-banner-text: #FEF4D9;
     --reviewer-name: #FEF4D9;
-    --review-text: #FEF4D9;
+    --reviewer-details: #FEF4D9;
 
 
 
@@ -220,7 +220,8 @@ p {
 }
 
 .reviewer-decription {
-    color: var(--revewer) font-size: 15px;
+    color: var(--reviewer-details);
+    font-size: 15px;
     line-height: 20px;
 }
 
@@ -238,6 +239,12 @@ p {
     font-size: 14px;
     line-height: 14px;
     letter-spacing: 1.12px;
+}
+
+/* Header */
+header {
+    border: transparent;
+    height: 120px;
 }
 
 /* Tablet Dimension */
