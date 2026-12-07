@@ -382,6 +382,92 @@ header {
     letter-spacing: 1.12px;
 }
 
+/* Footer */
+footer {
+    background-color: var(--background-color-footer);
+    padding: 100px 70px 0px 70px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 70px;
+}
+
+.footer-brand {
+    width: 33%;
+}
+
+.footer-brand img {
+    width: 76px;
+    height: 81px;
+    margin-bottom: 30px;
+}
+
+.title-footer {
+    margin-bottom: 25px;
+}
+
+.get-in-touch-title {
+    margin-bottom: 30px;
+}
+
+.email {
+    margin-bottom: 20px;
+}
+
+.footer-column p {
+    margin-bottom: 10px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.footer-column li {
+    padding: 7.5px 0;
+}
+
+.footer-column .first-link {
+    padding-top: 0;
+}
+
+.footer-column .last-link {
+    padding-bottom: 0;
+}
+
+.footer-column a {
+    text-decoration: none;
+    font-size: 19px;
+    line-height: 21px;
+}
+
+.footer-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-icons a {
+    width: 45px;
+    height: 45px;
+    border: 0.7px solid var(--paragraph-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-icons img {
+    width: 18px;
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--paragraph-color);
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
 
 /* Tablet Dimension */
 
