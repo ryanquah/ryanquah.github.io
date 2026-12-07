@@ -336,6 +336,12 @@ p {
     line-height: 1.33;
 }
 
+/* TEXT FIELD */
+.text-field {
+    padding: 13px 14px;
+    max-width: 450px;
+    max-height: 48.6px;
+}
 
 /* Header */
 header {
