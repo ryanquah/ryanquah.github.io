@@ -80,16 +80,24 @@
 
     /* Common Button */
     --btn-common-text: #FEF4D9;
-    --btn-common-background: #C19878;
+    --btn-common-background-normal: #C19878;
     --btn-common-background-hover: #BB8C68;
 
 
     /* Inverse Button */
-    --btn-inverse-text: #FEF4D9;
-    --btn-inverse-background: #101A1C;
+    --btn-inverse-text-normal: #FEF4D9;
+    --btn-inverse-text-hover: #0B1315;
+    --btn-inverse-border: #C19878;
+    --btn-inverse-background-normal: #0B1315;
     --btn-inverse-background-hover: #FEF4D9;
 
 }
+
+/* Hyperlink */
+a {
+    text-decoration: none;
+}
+
 
 /* === BASIC PAGE RESET === */
 /* Removes browser-default spacing so each page starts consistently. */
@@ -97,6 +105,74 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+}
+
+/* === SHARED BUTTON STYLES === */
+button {
+    border: none;
+    cursor: pointer;
+}
+
+.common-btn,
+.book-btn {
+    background-color: var(--btn-common-background-normal);
+    color: var(--btn-common-text);
+}
+
+.common-btn:hover,
+.book-btn:hover {
+    background-color: var(--btn-common-background-hover);
+}
+
+.nav-btn {
+    padding: 15px 30px;
+    background-color: var(--nav-btn-background-normal);
+    color: var(--nav-btn-text);
+    margin-left: 15px;
+}
+
+.nav-btn .nav-text,
+.book-btn .nav-text,
+.common-btn .nav-text,
+.inverse.btn .nav-text {
+    margin: 0;
+    padding: 0;
+}
+
+.nav-btn:hover {
+    background-color: var(--nav-btn-background-hover);
+}
+
+.inverse-btn {
+    color: var(--btn-inverse-text-normal);
+    background-color: var(--btn-inverse-background-normal);
+    border: 1px solid var(--btn-inverse-border);
+}
+
+.inverse-btn:hover {
+    background-color: var(--btn-inverse-background-hover);
+}
+
+.inverse-btn:hover .nav-text {
+    color: var(--btn-inverse-text-hover);
+}
+
+.book-btn {
+    padding: 15px 40px;
+}
+
+.common-btn,
+.inverse.btn {
+    padding: 17px 40px;
+}
+
+.common-btn,
+.nav-btn,
+.inverse.btn,
+.book-btn {
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+
 }
 
 /* === SHARED TEXT STYLES === */
@@ -108,7 +184,7 @@ body {
 
 h1 {
     font-size: 70px;
-    line-height: 85px;
+    line-height: 1.214;
 }
 
 .title-quote {
@@ -121,12 +197,12 @@ h1 {
 
 .title-bg {
     font-size: 229px;
-    line-height: 217px;
+    line-height: 0.948;
 }
 
 h2 {
     font-size: 57px;
-    line-height: 57px;
+    line-height: 1;
 }
 
 .title-main {
@@ -144,12 +220,12 @@ h2 {
 .title-booking {
     color: var(--title-booking);
     font-size: 47px;
-    line-height: 47px;
+    line-height: 1;
 }
 
 h3 {
     font-size: 35px;
-    line-height: 35px;
+    line-height: 1;
 }
 
 .title-section {
@@ -158,7 +234,7 @@ h3 {
 
 h4 {
     font-size: 23px;
-    line-height: 25px;
+    line-height: 1.087;
 }
 
 .sub-title {
@@ -171,7 +247,7 @@ h4 {
 
 h5 {
     font-size: 19px;
-    line-height: 21px;
+    line-height: 1.105;
 }
 
 .title-footer {
@@ -192,7 +268,7 @@ h5 {
 
 h6 {
     font-size: 14px;
-    line-height: 14px;
+    line-height: 1;
     letter-spacing: 1.7px;
 }
 
@@ -207,7 +283,7 @@ h6 {
 .textbutton {
     color: var(--textbutton);
     font-size: 16px;
-    line-height: 16px;
+    line-height: 1;
     letter-spacing: 1.3px;
 }
 
@@ -215,18 +291,42 @@ p {
     color: var(--paragraph-color);
     font-family: var(--font-paragraph);
     font-size: 17px;
-    line-height: 26px;
-    color: var(--paragraph-color);
+    line-height: 1.529;
 }
 
 .reviewer-decription {
     color: var(--reviewer-details);
     font-size: 15px;
-    line-height: 20px;
+    line-height: 1.33;
+}
+
+
+/* Header */
+header {
+    background-color: var(--nav-bg);
+    width: 100vw;
+    height: 121px;
+    padding: 20px 70px;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+
+.logo-img {
+    max-height: 81px;
+    height: auto;
+}
+
+.nav {
+    display: flex;
+    align-items: flex-end;
 }
 
 .nav-text {
     color: var(--nav-text);
+    text-transform: uppercase;
+    margin: 15px;
+    max-height: 47px;
 }
 
 .nav-selected-page {
@@ -237,15 +337,10 @@ p {
 .nav-selected-page {
     font-family: var(--font-heading);
     font-size: 14px;
-    line-height: 14px;
+    line-height: 1;
     letter-spacing: 1.12px;
 }
 
-/* Header */
-header {
-    border: transparent;
-    height: 120px;
-}
 
 /* Tablet Dimension */
 
@@ -254,50 +349,62 @@ header {
     /* === SHARED TEXT STYLES === */
     h1 {
         font-size: 50px;
-        line-height: 60px;
+        line-height: 1.2;
     }
 
     .title-bg {
         font-size: 200px;
-        line-height: 180px;
+        line-height: 0.9;
     }
 
     h2 {
         font-size: 45px;
-        line-height: 45px;
+        line-height: 1;
     }
 
     .title-booking {
         font-size: 36px;
-        line-height: 36px;
+        line-height: 1;
     }
 
     h3 {
         font-size: 28px;
-        line-height: 28px;
+        line-height: 1;
     }
 
     h4 {
         font-size: 20px;
-        line-height: 22px;
+        line-height: 1.1;
     }
 
     h5 {
         font-size: 18px;
-        line-height: 20px;
+        line-height: 1.111;
     }
 
     /* all h6 no changes*/
 
     /* paragraph & reviewer-description no changes*/
 
+
+    /* Header */
+
+    .nav-text {
+        color: var(--nav-text);
+        text-transform: uppercase;
+        padding: 15px;
+    }
+
+    /* nav-selected-page no changes */
+
     .nav-text,
     .nav-selected-page {
         font-family: var(--font-heading);
         font-size: 23px;
-        line-height: 28px;
+        line-height: 1.217;
         /*same letter-spacing*/
     }
+
 }
 
 /* Mobile Dimension */
@@ -307,37 +414,37 @@ header {
     /* === SHARED TEXT STYLES === */
     h1 {
         font-size: 35px;
-        line-height: 42px;
+        line-height: 1.2px;
     }
 
     .title-bg {
         font-size: 120px;
-        line-height: 108px;
+        line-height: 0.9;
     }
 
     h2 {
         font-size: 36px;
-        line-height: 36px;
+        line-height: 1;
     }
 
     .title-booking {
         font-size: 31px;
-        line-height: 31px;
+        line-height: 1;
     }
 
     h3 {
         font-size: 26px;
-        line-height: 26px;
+        line-height: 1;
     }
 
     h4 {
         font-size: 19px;
-        line-height: 21px;
+        line-height: 1.105;
     }
 
     h5 {
         font-size: 17px;
-        line-height: 19px;
+        line-height: 1.118;
     }
 
     /* all h6 no changes*/
