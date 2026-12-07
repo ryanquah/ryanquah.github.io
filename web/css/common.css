@@ -54,6 +54,8 @@
     --nav-selected-page: #93918B;
     --nav-btn-background-normal: #ED8A19;
     --nav-btn-background-hover: #E57E09;
+    --subpages-bg-normal: #71706b;
+    --subpages-bg-hover: #BB8C68;
 
     /* ==Text Field== */
     --textfield-text: #E5E7DE;
