@@ -61,7 +61,6 @@
 
     /* ==BACKGROUND COLORS== */
     --background-color: #0B1315;
-    --background-color-secondary: #131E21;
     --background-color-section: #131E21;
     --background-color-banner: #131E21;
     --background-color-footer: #131E21;
@@ -91,6 +90,14 @@
     --menu-button: #FEF4D9;
 }
 
+
+/* === Body === */
+body {
+    font-family: var(--font-heading);
+    font-weight: normal;
+    background-color: var(--background-color);
+}
+
 /* Hyperlink */
 a {
     text-decoration: none;
@@ -109,69 +116,63 @@ a {
 button {
     border: none;
     cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
 }
 
-.common-btn,
-.book-btn {
+.btn-common,
+.btn-book {
     background-color: var(--btn-common-background-normal);
     color: var(--btn-common-text);
 }
 
-.common-btn:hover,
-.book-btn:hover {
+.btn-common:hover,
+.btn-book:hover {
     background-color: var(--btn-common-background-hover);
 }
 
-.nav-btn {
+.btn-nav {
     padding: 15px 30px;
     background-color: var(--nav-btn-background-normal);
     color: var(--nav-btn-text);
     margin-left: 15px;
 }
 
-.nav-btn .nav-text,
-.book-btn .nav-text,
-.common-btn .nav-text,
-.inverse-btn .nav-text {
+.btn-nav .nav-text,
+.btn-book .nav-text,
+.btn-common .nav-text,
+.btn-inverse .nav-text {
     margin: 0;
     padding: 0;
 }
 
-.nav-btn:hover {
+.btn-nav:hover {
     background-color: var(--nav-btn-background-hover);
 }
 
-.inverse-btn {
+.btn-inverse {
     color: var(--btn-inverse-text-normal);
     background-color: var(--btn-inverse-background-normal);
     border: 1px solid var(--btn-inverse-border);
 }
 
-.inverse-btn:hover {
+.btn-inverse:hover {
     background-color: var(--btn-inverse-background-hover);
 }
 
-.inverse-btn:hover .nav-text {
+.btn-inverse:hover .nav-text {
     color: var(--btn-inverse-text-hover);
 }
 
-.book-btn {
+.btn-book {
     padding: 15px 40px;
 }
 
-.common-btn,
-.inverse-btn {
+.btn-common,
+.btn-inverse {
     padding: 17px 40px;
 }
 
-.common-btn,
-.nav-btn,
-.inverse-btn,
-.book-btn {
-    transition: all 0.3s ease;
-    text-transform: uppercase;
-
-}
 
 /* === Menu === */
 .menu-toggle {
@@ -208,12 +209,6 @@ button {
 }
 
 /* === SHARED TEXT STYLES === */
-body {
-    font-family: var(--font-heading);
-    font-weight: 400;
-    background-color: var(--background-color);
-
-}
 
 h1 {
     font-size: 70px;
@@ -350,8 +345,7 @@ p {
 /* Header */
 header {
     background-color: var(--nav-bg);
-    width: 100%;
-    height: 121px;
+    max-height: 121px;
     padding: 20px 70px;
     justify-content: space-between;
     align-items: center;
