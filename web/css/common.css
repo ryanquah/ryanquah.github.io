@@ -56,6 +56,7 @@
     --nav-btn-background-hover: #E57E09;
     --subpages-bg-normal: #1F242E;
     --subpages-bg-hover: #BB8C68;
+    --nav-bg: transparent;
 
     /* ==Text Field== */
     --textfield-text: #E5E7DE;
@@ -136,7 +137,7 @@ button {
 .nav-btn .nav-text,
 .book-btn .nav-text,
 .common-btn .nav-text,
-.inverse.btn .nav-text {
+.inverse-btn .nav-text {
     margin: 0;
     padding: 0;
 }
@@ -164,13 +165,13 @@ button {
 }
 
 .common-btn,
-.inverse.btn {
+.inverse-btn {
     padding: 17px 40px;
 }
 
 .common-btn,
 .nav-btn,
-.inverse.btn,
+.inverse-btn,
 .book-btn {
     transition: all 0.3s ease;
     text-transform: uppercase;
@@ -281,8 +282,8 @@ h4 {
     color: var(--sub-title);
 }
 
-.review-text {
-    color: var(--review-text);
+.reviewer-details {
+    color: var(--reviewer-details);
 }
 
 h5 {
