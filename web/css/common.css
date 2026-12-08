@@ -1,11 +1,6 @@
 /* === FONTS USED ACROSS THE WEBSITE === */
 @import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
 
-/* === BOX SIZING === */
-/* Makes padding and borders count as part of an element's set width and height. */
-* {
-    box-sizing: border-box;
-}
 
 /* === ROOT VARIABLES === */
 /* Reuse these values with var(--name), e.g. color: var(--accent-color); */
