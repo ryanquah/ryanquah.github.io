@@ -1,19 +1,6 @@
-/* === FONTS USED ACROSS THE WEBSITE === */
-@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
-
-
 /* === ROOT VARIABLES === */
 /* Reuse these values with var(--name), e.g. color: var(--accent-color); */
 :root {
-
-    /* ==font families== */
-    --font-heading: "Cormorant", serif;
-    /*Heading, Title, Text, Button, Hyperlink, (most of the text)*/
-
-    --font-paragraph: "Jost", sans-serif;
-    /*Paragraph & reviewer-description*/
-
-
     /* ==Text Colors== */
 
     /* Titles */
@@ -217,6 +204,7 @@ h1 {
 }
 
 .title-quote {
+    font-size: var(--title-quote-size);
     color: var(--title-quote);
 }
 
@@ -224,8 +212,8 @@ h1 {
     color: var(--title-animation);
 }
 
-.title-bg {
-    font-size: 229px;
+.title-section-end {
+    font-size: 15.5vw;
     line-height: 0.948;
 
 }
