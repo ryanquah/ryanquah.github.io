@@ -216,6 +216,7 @@ button {
 body {
     font-family: var(--font-heading);
     font-weight: 400;
+    background-color: var(--background-color);
 
 }
 
