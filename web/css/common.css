@@ -1,50 +1,15 @@
 /* === ROOT VARIABLES === */
 /* Reuse these values with var(--name), e.g. color: var(--accent-color); */
 :root {
-    /* ==Text Colors== */
-
-    /* Titles */
-    --title-main: #FEF4D9;
-    --title-quote: #FEF4D9;
-    --title-section: #FEF4D9;
-    --title-banner: #FEF4D9;
-    --title-footer: #FEF4D9;
-    --title-booking: #1F242E;
-    --title-bg: #0B1315;
-    --title-animation: #0B1315;
-    --sub-title: #FEF4D9;
-    --title-inquiry: #93918B;
-
-    /* Eyebrows & Paragraph */
-    --eyebrow-heading: #FEF4D9;
-    --eyebrow-booking: #1F242E;
-    --paragraph-color: #93918B;
-
-    /* Reviews */
-    --review-banner-text: #FEF4D9;
-    --reviewer-name: #FEF4D9;
-    --reviewer-details: #FEF4D9;
-
-
-
-    /* Hyperlink */
-    --hyperlink-text: #93918B;
+    /* ==== COLORS ==== */
 
     /* ==NAVIGATION== */
-    --nav-text: #FEF4D9;
-    --nav-btn-text: #FEF4D9;
     --nav-selected-page: #93918B;
     --nav-btn-background-normal: #ED8A19;
     --nav-btn-background-hover: #E57E09;
     --subpages-bg-normal: #1F242E;
     --subpages-bg-hover: #BB8C68;
     --nav-bg: transparent;
-
-    /* ==Text Field== */
-    --textfield-text: #E5E7DE;
-    --textfield-background: #E5E7DE;
-    --textfield-border: #E5E7DE;
-
 
     /* ==BACKGROUND COLORS== */
     --background-color: #0B1315;
@@ -58,7 +23,7 @@
     /* ==BUTTONS== */
 
     /* Text Button, Text that is a button */
-    --textbutton: #FEF4D9;
+    --text-button: #FEF4D9;
 
     /* Common Button */
     --btn-common-text: #FEF4D9;
@@ -160,141 +125,6 @@ button {
     padding: 17px 40px;
 }
 
-/* === SHARED TEXT STYLES === */
-
-h1 {
-    font-size: 70px;
-    line-height: 1.214;
-    font-weight: normal;
-}
-
-.title-quote {
-    font-size: var(--title-quote-size);
-    color: var(--title-quote);
-}
-
-.title-animation {
-    color: var(--title-animation);
-}
-
-.title-section-end {
-    font-size: 15.5vw;
-    line-height: 0.948;
-
-}
-
-h2 {
-    font-size: 57px;
-    line-height: 1;
-    font-weight: normal;
-}
-
-.title-main {
-    color: var(--title-main);
-}
-
-.title-banner {
-    color: var(--title-banner);
-}
-
-.review-banner-text {
-    color: var(--review-banner-text);
-}
-
-.title-booking {
-    color: var(--title-booking);
-    font-size: 47px;
-    line-height: 1;
-}
-
-h3 {
-    font-size: 35px;
-    line-height: 1;
-    font-weight: normal;
-}
-
-.title-section {
-    color: var(--title-section);
-}
-
-h4 {
-    font-size: 23px;
-    line-height: 1.087;
-    font-weight: normal;
-}
-
-.sub-title {
-    color: var(--sub-title);
-}
-
-.reviewer-details {
-    color: var(--reviewer-details);
-}
-
-h5 {
-    font-size: 19px;
-    line-height: 1.105;
-    font-weight: normal;
-}
-
-.title-footer {
-    color: var(--title-footer);
-}
-
-.title-inquiry {
-    color: var(--title-inquiry);
-}
-
-.hyperlink-text {
-    color: var(--hyperlink-text);
-}
-
-.reviewer-name {
-    color: var(--reviewer-name);
-}
-
-h6 {
-    font-size: 14px;
-    line-height: 1;
-    letter-spacing: 1.7px;
-    font-weight: normal;
-}
-
-.eyebrow-heading {
-    color: var(--eyebrow-heading);
-}
-
-.eyebrow-booking {
-    color: var(--eyebrow-booking);
-}
-
-.textbutton {
-    color: var(--textbutton);
-    font-size: 16px;
-    line-height: 1;
-    letter-spacing: 1.3px;
-}
-
-p {
-    color: var(--paragraph-color);
-    font-family: var(--font-paragraph);
-    font-size: 17px;
-    line-height: 1.529;
-}
-
-.reviewer-decription {
-    color: var(--reviewer-details);
-    font-size: 15px;
-    line-height: 1.33;
-}
-
-/* TEXT FIELD */
-.text-field {
-    padding: 13px 14px;
-    max-width: 450px;
-    max-height: 48.6px;
-}
-
 
 /* Tablet Dimension */
 
@@ -305,91 +135,8 @@ p {
         background-color: transparent;
         /* to remove the orange button animation*/
     }
-
-    /* === SHARED TEXT STYLES === */
-    h1 {
-        font-size: 50px;
-        line-height: 1.2;
-    }
-
-    .title-bg {
-        font-size: 200px;
-        line-height: 0.9;
-    }
-
-    h2 {
-        font-size: 45px;
-        line-height: 1;
-    }
-
-    .title-booking {
-        font-size: 36px;
-        line-height: 1;
-    }
-
-    h3 {
-        font-size: 28px;
-        line-height: 1;
-    }
-
-    h4 {
-        font-size: 20px;
-        line-height: 1.1;
-    }
-
-    h5 {
-        font-size: 18px;
-        line-height: 1.111;
-    }
-
-    /* all h6 no changes*/
-
-    /* paragraph & reviewer-description no changes*/
-
-
 }
 
 /* Mobile Dimension */
 
-@media (max-width: 766px) {
-
-    /* === SHARED TEXT STYLES === */
-    h1 {
-        font-size: 35px;
-        line-height: 1.2px;
-    }
-
-    .title-bg {
-        font-size: 120px;
-        line-height: 0.9;
-    }
-
-    h2 {
-        font-size: 36px;
-        line-height: 1;
-    }
-
-    .title-booking {
-        font-size: 31px;
-        line-height: 1;
-    }
-
-    h3 {
-        font-size: 26px;
-        line-height: 1;
-    }
-
-    h4 {
-        font-size: 19px;
-        line-height: 1.105;
-    }
-
-    h5 {
-        font-size: 17px;
-        line-height: 1.118;
-    }
-
-    /* all h6 no changes*/
-
-    /* paragraph no changes*/
-}
+@media (max-width: 766px) {}

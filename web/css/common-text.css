@@ -11,29 +11,641 @@
     /*Heading, Title, Text, Button, Hyperlink, (most of the text)*/
 
     --font-paragraph: "Jost", sans-serif;
-    /*Paragraph & reviewer-description*/
+    /*Paragraph, reviewer-description & Nav*/
 
-    /* Font Sizes */
+
+    /* ==Text Colors== */
+
+    /* Titles */
+    --title-main: #FEF4D9;
+    --title-quote: #FEF4D9;
+    --title-section: #FEF4D9;
+    --title-banner: #FEF4D9;
+    --title-footer: #FEF4D9;
+    --title-booking: #1F242E;
+    --title-section-end: #0B1315;
+    --title-animation: #0B1315;
+    --sub-title: #FEF4D9;
+    --title-inquiry: #93918B;
+
+    /* Eyebrows & Paragraph */
+    --eyebrow-heading: #FEF4D9;
+    --eyebrow-booking: #1F242E;
+    --paragraph-color: #93918B;
+    --text-button: #FEF4D9;
+
+    /* Reviews */
+    --review-banner-text: #FEF4D9;
+    --reviewer-name: #FEF4D9;
+    --reviewer-details: #FEF4D9;
+
+    /* Hyperlink */
+    --hyperlink-text: #93918B;
+
+    /* ==NAVIGATION== */
+    --nav-text: #FEF4D9;
+    --nav-btn-text: #FEF4D9;
+
+    /* ==Text Field== */
+    --textfield-text: #82878E;
+    --textfield-background: transparent;
+    --textfield-border: #82878E;
+
+
+    /* ==== Font Sizes ==== */
 
     /* H1 */
     --title-quote-size: 70px;
+    --title-quote-size-tab: 50px;
+    --title-quote-size-mob: 35px;
+
     --title-animation-size: 70px;
-    --title-section-end: 15.5vw;
+    --title-animation-size-tab: 50px;
+    --title-animation-size-mob: 35px;
+
+    --title-section-end-size: 15.5vw;
+    --title-section-end-size-tab: 15.5vw;
+    --title-section-end-size-mob: 15.5vw;
 
     /* H2 */
     --title-main-size: 57px;
-    --title-banner-size: 57px;
-    --review-banner-text-size: 57px;
-    --title-booking-size: 57px;
+    --title-main-size-tab: 45px;
+    --title-main-size-mob: 36px;
 
-    /* Line Height */
+    --title-banner-size: 57px;
+    --title-banner-size-tab: 45px;
+    --title-banner-size-mob: 36px;
+
+    --review-banner-text-size: 57px;
+    --review-banner-text-size-tab: 45px;
+    --review-banner-text-size-mob: 36px;
+
+    --title-booking-size: 47px;
+    --title-booking-size-tab: 36px;
+    --title-booking-size-mob: 31px;
+
+    /* H3 */
+    --title-section-size: 35px;
+    --title-section-size-tab: 28px;
+    --title-section-size-mob: 26px;
+
+    /* H4 */
+    --sub-title-size: 23px;
+    --sub-title-size-tab: 20px;
+    --sub-title-size-mob: 19px;
+
+    --reviewer-details-size: 23px;
+    --reviewer-details-size-tab: 20px;
+    --reviewer-details-size-mob: 19px;
+
+    /* H5 */
+    --title-footer-size: 19px;
+    --title-footer-size-tab: 18px;
+    --title-footer-size-mob: 17px;
+
+    --title-inquiry-size: 19px;
+    --title-inquiry-size-tab: 18px;
+    --title-inquiry-size-mob: 17px;
+
+    --hyperlink-text-size: 19px;
+    --hyperlink-text-size-tab: 18px;
+    --hyperlink-text-size-mob: 17px;
+
+    --reviewer-name-size: 19px;
+    --reviewer-name-size-tab: 18px;
+    --reviewer-name-size-mob: 17px;
+
+    /* H6 */
+    --eyebrow-heading-size: 14px;
+    --eyebrow-heading-size-tab: 14px;
+    --eyebrow-heading-size-mob: 14px;
+
+    --eyebrow-booking-size: 14px;
+    --eyebrow-booking-size-tab: 14px;
+    --eyebrow-booking-size-mob: 14px;
+
+    --text-button-size: 16px;
+    --text-button-size-tab: 16px;
+    --text-button-size-mob: 16px;
+
+    /* P */
+    --paragraph-size: 17px;
+    --paragraph-size-tab: 17px;
+    --paragraph-size-mob: 16px;
+
+    --reviewer-description-size: 15px;
+    --reviewer-description-size-tab: 15px;
+    --reviewer-description-size-mob: 15px;
+
+    /* Nav */
+    --nav-text-size: 14px;
+    --nav-text-size-tab: 23px;
+    --nav-text-size-mob: 23px;
+
+    --nav-selected-page-size: 14px;
+    --nav-selected-page-size-tab: 23px;
+    --nav-selected-page-size-mob: 23px;
+
+
+    /* ===== Line Height ==== */
 
     /* H1 */
-    --title-quote-line: 1.214;
-    --title-animation-line: 1.214;
-    --title-section-end-line: 0.948;
+    --title-quote-line: 1.2;
+    --title-animation-line: 1.2;
+    --title-section-end-line: 1;
+
+    /* H2 */
+    --title-main-line: 1;
+    --title-banner-line: 1;
+    --review-banner-text-line: 1;
+    --title-booking-line: 1;
+
+    /* H3 */
+    --title-section-line: 1;
+
+    /* H4 */
+    --sub-title-line: 1;
+    --reviewer-details-line: 1;
+
+    /* H5 */
+    --title-footer-line: 1.1;
+    --title-inquiry-line: 1.1;
+    --hyperlink-text-line: 1.1;
+    --reviewer-name-line: 1.1;
+
+    /* H6 */
+    --eyebrow-heading-line: 1;
+    --eyebrow-booking-line: 1;
+    --text-button-line: 1;
+
+    /* P */
+    --paragraph-line: 1.5;
+    --reviewer-description-line: 1.3;
+
+    /* Nav */
+    --nav-text-line: 1;
+    --nav-selected-page-line: 1;
+
+
+    /* ==== Letter Spacing ==== */
+
+    /* H6 */
+    --eyebrow-heading-space: 1.7px;
+    --eyebrow-booking-space: 1.7px;
+    --text-button-space: 1.3px;
+
+    /* Nav */
+    --nav-text-space: 1.1px;
+    --nav-selected-page-space: 1.1px;
+
+}
+
+/* === SHARED TEXT STYLES === */
+
+/* == Desktop == */
+/* H1 */
+
+.title-quote {
+    color: var(--title-quote);
+    font-size: var(--title-quote-size);
+    line-height: var(--title-quote-line);
+}
+
+.title-animation {
+    color: var(--title-animation);
+    font-size: var(--title-animation-size);
+    line-height: var(--title-animation-line);
+}
+
+.title-section-end {
+    color: var(--title-section-end);
+    font-size: var(--title-section-end-size);
+    line-height: var(--title-section-end-line);
+}
+
+/* H2 */
+
+.title-main {
+    color: var(--title-main);
+    font-size: var(--title-main-size);
+    line-height: var(--title-main-line);
+}
+
+.title-banner {
+    color: var(--title-banner);
+    font-size: var(--title-banner-size);
+    line-height: var(--title-banner-line);
+}
+
+.review-banner-text {
+    color: var(--review-banner-text);
+    font-size: var(--review-banner-text-size);
+    line-height: var(--review-banner-text-line);
+}
+
+.title-booking {
+    color: var(--title-booking);
+    font-size: var(--title-booking-size);
+    line-height: var(--title-booking-line);
+}
+
+/* H3 */
+
+.title-section {
+    color: var(--title-section);
+    font-size: var(--title-section-size);
+    line-height: var(--title-section-line);
+}
+
+/* H4 */
+
+.sub-title {
+    color: var(--sub-title);
+    font-size: var(--sub-title-size);
+    line-height: var(--sub-title-line);
+}
+
+.reviewer-details {
+    color: var(--reviewer-details);
+    font-size: var(--reviewer-details-size);
+    line-height: var(--reviewer-details-line);
+}
+
+/* H5 */
+
+.title-footer {
+    color: var(--title-footer);
+    font-size: var(--title-footer-size);
+    line-height: var(--title-footer-line);
+}
+
+.title-inquiry {
+    color: var(--title-inquiry);
+    font-size: var(--title-inquiry-size);
+    line-height: var(--title-inquiry-line);
+}
+
+.hyperlink-text {
+    color: var(--hyperlink-text);
+    font-size: var(--hyperlink-text-size);
+    line-height: var(--hyperlink-text-line);
+}
+
+.reviewer-name {
+    color: var(--reviewer-name);
+    font-size: var(--reviewer-name-size);
+    line-height: var(--reviewer-name-line);
+}
+
+/* H6 */
+
+.eyebrow-heading {
+    color: var(--eyebrow-heading);
+    font-size: var(--eyebrow-heading-size);
+    line-height: var(--eyebrow-heading-line);
+}
+
+.eyebrow-booking {
+    color: var(--eyebrow-booking);
+    font-size: var(--eyebrow-booking-size);
+    line-height: var(--eyebrow-booking-line);
+}
+
+.textbutton {
+    color: var(--text-button);
+    font-size: var(--text-button-size);
+    line-height: var(--text-button-line);
+}
+
+.paragraph {
+    color: var(--paragraph-color);
+    font-size: var(--paragraph-size);
+    line-height: var(--paragraph-line);
+}
+
+/* P */
+
+.reviewer-description {
+    color: var(--paragraph-color);
+    font-size: var(--reviewer-description-size);
+    line-height: var(--reviewer-description-line);
+}
+
+/* Nav */
+.nav-text {
+    color: var(--nav-text);
+    font-size: var(--nav-text-size);
+    line-height: var(--nav-text-line);
+    letter-spacing: var(--nav-text-space);
+}
+
+.nav-selected-page {
+    color: var(--nav-selected-page);
+    font-size: var(--nav-selected-page-size);
+    line-height: var(--nav-selected-page-line);
+    letter-spacing: var(--nav-selected-page-space);
+}
+
+/* TEXT FIELD */
+.text-field {
+    padding: 13px 14px;
+    max-width: 450px;
+    max-height: 48.6px;
+}
+
+
+/* Tablet Dimension */
+
+@media (max-width: 1280px) {
+    /* H1 */
+
+    .title-quote {
+        color: var(--title-quote);
+        font-size: var(--title-quote-size-tab);
+        line-height: var(--title-quote-line);
+    }
+
+    .title-animation {
+        color: var(--title-animation);
+        font-size: var(--title-animation-size-tab);
+        line-height: var(--title-animation-line);
+    }
+
+    .title-section-end {
+        color: var(--title-section-end);
+        font-size: var(--title-section-end-size-tab);
+        line-height: var(--title-section-end-line);
+    }
 
     /* H2 */
 
-    /* Letter Spacing */
+    .title-main {
+        color: var(--title-main);
+        font-size: var(--title-main-size-tab);
+        line-height: var(--title-main-line);
+    }
+
+    .title-banner {
+        color: var(--title-banner);
+        font-size: var(--title-banner-size-tab);
+        line-height: var(--title-banner-line);
+    }
+
+    .review-banner-text {
+        color: var(--review-banner-text);
+        font-size: var(--review-banner-text-size-tab);
+        line-height: var(--review-banner-text-line);
+    }
+
+    .title-booking {
+        color: var(--title-booking);
+        font-size: var(--title-booking-size-tab);
+        line-height: var(--title-booking-line);
+    }
+
+    /* H3 */
+
+    .title-section {
+        color: var(--title-section);
+        font-size: var(--title-section-size-tab);
+        line-height: var(--title-section-line);
+    }
+
+    /* H4 */
+
+    .sub-title {
+        color: var(--sub-title);
+        font-size: var(--sub-title-size-tab);
+        line-height: var(--sub-title-line);
+    }
+
+    .reviewer-details {
+        color: var(--reviewer-details);
+        font-size: var(--reviewer-details-size-tab);
+        line-height: var(--reviewer-details-line);
+    }
+
+    /* H5 */
+
+    .title-footer {
+        color: var(--title-footer);
+        font-size: var(--title-footer-size-tab);
+        line-height: var(--title-footer-line);
+    }
+
+    .title-inquiry {
+        color: var(--title-inquiry);
+        font-size: var(--title-inquiry-size-tab);
+        line-height: var(--title-inquiry-line);
+    }
+
+    .hyperlink-text {
+        color: var(--hyperlink-text);
+        font-size: var(--hyperlink-text-size-tab);
+        line-height: var(--hyperlink-text-line);
+    }
+
+    .reviewer-name {
+        color: var(--reviewer-name);
+        font-size: var(--reviewer-name-size-tab);
+        line-height: var(--reviewer-name-line);
+    }
+
+    /* H6 */
+
+    .eyebrow-heading {
+        color: var(--eyebrow-heading);
+        font-size: var(--eyebrow-heading-size-tab);
+        line-height: var(--eyebrow-heading-line);
+    }
+
+    .eyebrow-booking {
+        color: var(--eyebrow-booking);
+        font-size: var(--eyebrow-booking-size-tab);
+        line-height: var(--eyebrow-booking-line);
+    }
+
+    .textbutton {
+        color: var(--text-button);
+        font-size: var(--text-button-size-tab);
+        line-height: var(--text-button-line);
+    }
+
+    .paragraph {
+        color: var(--paragraph-color);
+        font-size: var(--paragraph-size-tab);
+        line-height: var(--paragraph-line);
+    }
+
+    /* P */
+
+    .reviewer-description {
+        color: var(--paragraph-color);
+        font-size: var(--reviewer-description-size-tab);
+        line-height: var(--reviewer-description-line);
+    }
+
+    /* Nav */
+    .nav-text {
+        color: var(--nav-text);
+        font-size: var(--nav-text-size-tab);
+        line-height: var(--nav-text-line);
+        letter-spacing: var(--nav-text-space);
+    }
+
+    .nav-selected-page {
+        color: var(--nav-selected-page);
+        font-size: var(--nav-selected-page-size-tab);
+        line-height: var(--nav-selected-page-line);
+        letter-spacing: var(--nav-selected-page-space);
+    }
+}
+
+
+/* Mobile Dimension */
+
+@media (max-width: 766px) {
+
+    /* H1 */
+
+    .title-quote {
+        color: var(--title-quote);
+        font-size: var(--title-quote-size-mob);
+        line-height: var(--title-quote-line);
+    }
+
+    .title-animation {
+        color: var(--title-animation);
+        font-size: var(--title-animation-size-mob);
+        line-height: var(--title-animation-line);
+    }
+
+    .title-section-end {
+        color: var(--title-section-end);
+        font-size: var(--title-section-end-size-mob);
+        line-height: var(--title-section-end-line);
+    }
+
+    /* H2 */
+
+    .title-main {
+        color: var(--title-main);
+        font-size: var(--title-main-size-mob);
+        line-height: var(--title-main-line);
+    }
+
+    .title-banner {
+        color: var(--title-banner);
+        font-size: var(--title-banner-size-mob);
+        line-height: var(--title-banner-line);
+    }
+
+    .review-banner-text {
+        color: var(--review-banner-text);
+        font-size: var(--review-banner-text-size-mob);
+        line-height: var(--review-banner-text-line);
+    }
+
+    .title-booking {
+        color: var(--title-booking);
+        font-size: var(--title-booking-size-mob);
+        line-height: var(--title-booking-line);
+    }
+
+    /* H3 */
+
+    .title-section {
+        color: var(--title-section);
+        font-size: var(--title-section-size-mob);
+        line-height: var(--title-section-line);
+    }
+
+    /* H4 */
+
+    .sub-title {
+        color: var(--sub-title);
+        font-size: var(--sub-title-size-mob);
+        line-height: var(--sub-title-line);
+    }
+
+    .reviewer-details {
+        color: var(--reviewer-details);
+        font-size: var(--reviewer-details-size-mob);
+        line-height: var(--reviewer-details-line);
+    }
+
+    /* H5 */
+
+    .title-footer {
+        color: var(--title-footer);
+        font-size: var(--title-footer-size-mob);
+        line-height: var(--title-footer-line);
+    }
+
+    .title-inquiry {
+        color: var(--title-inquiry);
+        font-size: var(--title-inquiry-size-mob);
+        line-height: var(--title-inquiry-line);
+    }
+
+    .hyperlink-text {
+        color: var(--hyperlink-text);
+        font-size: var(--hyperlink-text-size-mob);
+        line-height: var(--hyperlink-text-line);
+    }
+
+    .reviewer-name {
+        color: var(--reviewer-name);
+        font-size: var(--reviewer-name-size-mob);
+        line-height: var(--reviewer-name-line);
+    }
+
+    /* H6 */
+
+    .eyebrow-heading {
+        color: var(--eyebrow-heading);
+        font-size: var(--eyebrow-heading-size-mob);
+        line-height: var(--eyebrow-heading-line);
+    }
+
+    .eyebrow-booking {
+        color: var(--eyebrow-booking);
+        font-size: var(--eyebrow-booking-size-mob);
+        line-height: var(--eyebrow-booking-line);
+    }
+
+    .textbutton {
+        color: var(--text-button);
+        font-size: var(--text-button-size-mob);
+        line-height: var(--text-button-line);
+    }
+
+    .paragraph {
+        color: var(--paragraph-color);
+        font-size: var(--paragraph-size-mob);
+        line-height: var(--paragraph-line);
+    }
+
+    /* P */
+
+    .reviewer-description {
+        color: var(--paragraph-color);
+        font-size: var(--reviewer-description-size-mob);
+        line-height: var(--reviewer-description-line);
+    }
+
+    /* Nav */
+    .nav-text {
+        color: var(--nav-text);
+        font-size: var(--nav-text-size-mob);
+        line-height: var(--nav-text-line);
+        letter-spacing: var(--nav-text-space);
+    }
+
+    .nav-selected-page {
+        color: var(--nav-selected-page);
+        font-size: var(--nav-selected-page-size-mob);
+        line-height: var(--nav-selected-page-line);
+        letter-spacing: var(--nav-selected-page-space);
+    }
 }
