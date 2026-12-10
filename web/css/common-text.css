@@ -203,6 +203,38 @@
 /* === SHARED TEXT STYLES === */
 
 /* == Desktop == */
+/* Font Family */
+.title-quote,
+.title-animation,
+.title-animation,
+.title-section-end,
+.title-main,
+.title-banner,
+.review-banner-text,
+.title-booking,
+.title-section,
+.sub-title,
+.reviewer-details,
+.title-footer,
+.title-inquiry,
+.hyperlink-text,
+.reviewer-name,
+.eyebrow-heading,
+.eyebrow-booking,
+.textbutton,
+.nav-text,
+.nav-selected-page {
+    font-family: var(--font-heading);
+    font-weight: normal;
+}
+
+.paragraph,
+.reviewer-description {
+    font-family: var(--font-paragraph);
+    font-weight: normal;
+}
+
+
 /* H1 */
 
 .title-quote {
