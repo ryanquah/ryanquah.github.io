@@ -19,8 +19,6 @@ header {
 }
 
 .nav-text {
-    color: var(--nav-text);
-    text-transform: uppercase;
     margin: 15px;
     max-height: 47px;
     transition: color 0.4s ease;
@@ -30,17 +28,8 @@ header {
     color: var(--nav-selected-page);
 }
 
-.nav-selected-page {
-    color: var(--nav-selected-page);
-}
+.nav-selected-page {}
 
-.nav-text,
-.nav-selected-page {
-    font-family: var(--font-heading);
-    font-size: 14px;
-    line-height: 1;
-    letter-spacing: 1.12px;
-}
 
 /* === Menu === */
 .menu-toggle {
@@ -94,20 +83,11 @@ header {
     }
 
     .nav-text {
-        color: var(--nav-text);
-        text-transform: uppercase;
         padding: 15px;
     }
 
     /* nav-selected-page no changes */
 
-    .nav-text,
-    .nav-selected-page {
-        font-family: var(--font-heading);
-        font-size: 23px;
-        line-height: 1.217;
-        /*same letter-spacing*/
-    }
 
     /* === Menu === */
 

@@ -337,6 +337,7 @@
     font-size: var(--nav-text-size);
     line-height: var(--nav-text-line);
     letter-spacing: var(--nav-text-space);
+    text-transform: uppercase;
 }
 
 .nav-selected-page {
@@ -344,6 +345,7 @@
     font-size: var(--nav-selected-page-size);
     line-height: var(--nav-selected-page-line);
     letter-spacing: var(--nav-selected-page-space);
+    text-transform: uppercase;
 }
 
 /* TEXT FIELD */
@@ -491,6 +493,7 @@
         font-size: var(--nav-text-size-tab);
         line-height: var(--nav-text-line);
         letter-spacing: var(--nav-text-space);
+        text-transform: uppercase;
     }
 
     .nav-selected-page {
@@ -498,6 +501,7 @@
         font-size: var(--nav-selected-page-size-tab);
         line-height: var(--nav-selected-page-line);
         letter-spacing: var(--nav-selected-page-space);
+        text-transform: uppercase;
     }
 }
 
@@ -640,6 +644,7 @@
         font-size: var(--nav-text-size-mob);
         line-height: var(--nav-text-line);
         letter-spacing: var(--nav-text-space);
+        text-transform: uppercase;
     }
 
     .nav-selected-page {
@@ -647,5 +652,6 @@
         font-size: var(--nav-selected-page-size-mob);
         line-height: var(--nav-selected-page-line);
         letter-spacing: var(--nav-selected-page-space);
+        text-transform: uppercase;
     }
 }
