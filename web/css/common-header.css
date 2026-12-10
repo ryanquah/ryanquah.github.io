@@ -37,6 +37,11 @@ header {
 }
 
 /* === Submenu === */
+
+.has-submenu {
+    position: relative;
+}
+
 .submenu {
     opacity: 0;
     /* make submenu not visible */
@@ -45,13 +50,19 @@ header {
     /* make the submenu not hoverable or clickable */
     transition: all 0.5s;
     background-color: var(--subpages-bg-normal);
-    padding: 10px;
+    padding: 0px;
 }
 
 .submenu a {
     display: block;
     /* make second link to next line */
-    padding: 5px;
+    padding: 5px 10px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.submenu a:hover {
+    background-color: var(--subpages-bg-hover);
 }
 
 .has-submenu:hover>.submenu {
@@ -61,9 +72,10 @@ header {
     /* make the submenu hoverable/clickable again */
 }
 
-.has-submenu>a::after {
-    margin-left: 2px;
+.has-submenu>a:hover .nav-text {
+    color: var(--nav-selected-page);
 }
+
 
 
 /* Tablet Dimension */
@@ -135,6 +147,12 @@ header {
         background: transparent;
     }
 
+    .submenu-tab .nav-text {
+        font-size: 16px;
+        margin: 0;
+        margin-left: 15px;
+        margin-top: -10px;
+    }
 }
 
 @media (max-width: 766px) {

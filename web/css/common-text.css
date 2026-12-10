@@ -349,6 +349,12 @@
     line-height: var(--text-button-line);
 }
 
+p {
+    color: var(--paragraph-color);
+    font-size: var(--paragraph-size);
+    line-height: var(--paragraph-line);
+}
+
 .paragraph {
     color: var(--paragraph-color);
     font-size: var(--paragraph-size);
