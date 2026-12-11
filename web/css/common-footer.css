@@ -4,7 +4,6 @@ footer {
     padding: 100px 70px 0px 70px;
 }
 
-
 .footer-top {
     display: flex;
     justify-content: space-between;
@@ -12,11 +11,9 @@ footer {
     padding-bottom: 70px;
 }
 
-
 .footer-brand {
     width: 38%;
 }
-
 
 .footer-brand img {
     width: 76px;
@@ -24,60 +21,46 @@ footer {
     margin-bottom: 30px;
 }
 
-
 .title-footer {
     margin-bottom: 25px;
 }
-
 
 .get-in-touch-title {
     margin-bottom: 30px;
 }
 
-
 .email {
     margin-bottom: 15px;
 }
-
-
-.footer-column p {
-    margin-bottom: 10px;
-}
-
 
 .footer-column ul {
     list-style: none;
     padding-left: 0;
 }
 
-
 .footer-column li {
     padding: 7.5px 0;
 }
-
 
 .footer-column .first-link {
     padding-top: 0;
 }
 
-
 .footer-column .last-link {
     padding-bottom: 0;
 }
 
-
 .footer-column a {
+    display: block;
     text-decoration: none;
     font-size: 19px;
-    line-height: 21px;
+    line-height: 26px;
 }
-
 
 .footer-icons {
     display: flex;
     gap: 12px;
 }
-
 
 .footer-icons a {
     width: 45px;
@@ -89,14 +72,93 @@ footer {
     justify-content: center;
 }
 
-
 .footer-icons img {
     width: 18px;
 }
-
 
 .footer-bottom {
     border-top: 1px solid var(--paragraph-color);
     padding-top: 30px;
     padding-bottom: 30px;
+}
+
+/* Tablet Dimension */
+@media (max-width: 1280px) {
+
+    footer {
+        padding: 70px 30px 0px 30px;
+    }
+
+    .footer-top {
+        flex-wrap: wrap;
+        row-gap: 40px;
+        padding-bottom: 55px;
+    }
+
+    .footer-brand {
+        width: 1279px;
+    }
+
+    .footer-brand p {
+        max-width: 800px;
+    }
+
+    .title-footer,
+    .get-in-touch-title {
+        margin-bottom: 17px;
+    }
+
+    .footer-column li {
+        padding: 6.5px 0;
+    }
+
+    .footer-bottom {
+        border-top: 1px solid var(--paragraph-color);
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+}
+
+
+/* Mobile Dimension */
+@media (max-width: 766px) {
+
+    footer {
+        padding: 60px 20px 0px 20px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        row-gap: 30px;
+        padding-bottom: 40px;
+    }
+
+    .footer-brand {
+        width: auto;
+    }
+
+    .title-footer {
+        margin-bottom: 15px;
+    }
+
+    .get-in-touch-title {
+        margin-bottom: 17px;
+    }
+
+    .email {
+        margin-bottom: 10px;
+    }
+
+    .footer-column li {
+        padding: 5px 0;
+    }
+
+    .footer-icons {
+        flex-wrap: wrap;
+    }
+
+    .footer-bottom {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
 }
