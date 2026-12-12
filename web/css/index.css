@@ -1,3 +1,10 @@
 .title-bg {
     font-size: 15.5vw;
 }
+
+.hero {
+    background-image: url("../images/home/elementrabg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
