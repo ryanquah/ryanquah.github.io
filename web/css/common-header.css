@@ -24,6 +24,14 @@ header {
     transition: color 0.4s ease;
 }
 
+.nav-text.nav-selected-page {
+    color: var(--nav-selected-page);
+}
+
+.btn-nav .nav-text.nav-selected-page {
+    color: var(--nav-text);
+}
+
 .nav>a:hover .nav-text {
     color: var(--nav-selected-page);
 }
@@ -145,6 +153,10 @@ header {
 
     .btn-nav:hover .nav-text,
     .btn-nav:active .nav-text {
+        color: var(--nav-selected-page);
+    }
+
+    .btn-nav .nav-text.nav-selected-page {
         color: var(--nav-selected-page);
     }
 

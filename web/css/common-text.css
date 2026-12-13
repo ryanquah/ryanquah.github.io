@@ -562,7 +562,6 @@ p {
 
     .nav-selected-page {
         color: var(--nav-selected-page);
-        font-size: var(--nav-selected-page-size-tab);
         line-height: var(--nav-selected-page-line);
         letter-spacing: var(--nav-selected-page-space);
         text-transform: uppercase;
@@ -719,7 +718,6 @@ p {
 
     .nav-selected-page {
         color: var(--nav-selected-page);
-        font-size: var(--nav-selected-page-size-mob);
         line-height: var(--nav-selected-page-line);
         letter-spacing: var(--nav-selected-page-space);
         text-transform: uppercase;
