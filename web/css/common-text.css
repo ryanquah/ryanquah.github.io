@@ -243,6 +243,16 @@ p,
     font-weight: normal;
 }
 
+.title-main,
+.eyebrow-heading,
+.eyebrow-booking,
+.sub-title,
+.nav-text,
+.nav-selected-page,
+.nav-sub-text {
+    text-transform: uppercase;
+}
+
 
 /* H1 */
 
@@ -353,7 +363,6 @@ p,
     font-size: var(--eyebrow-heading-size);
     line-height: var(--eyebrow-heading-line);
     letter-spacing: var(--eyebrow-heading-space);
-    text-transform: uppercase;
 }
 
 .eyebrow-booking {
@@ -399,7 +408,6 @@ p {
     font-size: var(--nav-text-size);
     line-height: var(--nav-text-line);
     letter-spacing: var(--nav-text-space);
-    text-transform: uppercase;
 }
 
 .nav-selected-page {
@@ -407,7 +415,6 @@ p {
     font-size: var(--nav-selected-page-size);
     line-height: var(--nav-selected-page-line);
     letter-spacing: var(--nav-selected-page-space);
-    text-transform: uppercase;
 }
 
 .nav-sub-text {
@@ -415,7 +422,6 @@ p {
     font-size: var(--nav-sub-text-size);
     line-height: var(--nav-sub-text-line);
     letter-spacing: var(--nav-sub-text-space);
-    text-transform: uppercase;
 }
 
 /* TEXT FIELD */

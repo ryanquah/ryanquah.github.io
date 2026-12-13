@@ -44,6 +44,10 @@
     /* ==TEXT LINKS== */
     --hyperlink-text-hover: #BB8C68;
 
+    /* ==Lines== */
+    --line-seperator: #BB8C68;
+    --img-frame: #BB8C68;
+
 }
 
 /* === Body === */
@@ -128,6 +132,9 @@ button {
     padding: 17px 40px;
 }
 
+.imgframe {
+    border: 1px solid var(--img-frame)
+}
 
 
 /* Tablet Dimension */
