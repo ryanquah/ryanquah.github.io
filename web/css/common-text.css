@@ -45,6 +45,7 @@
     /* ==NAVIGATION== */
     --nav-text: #FEF4D9;
     --nav-btn-text: #FEF4D9;
+    --nav-sub-text: #FEF4D9;
 
     /* ==Text Field== */
     --textfield-text: #82878E;
@@ -146,6 +147,10 @@
     --nav-selected-page-size-tab: 23px;
     --nav-selected-page-size-mob: 23px;
 
+    --nav-sub-text-size: 14px;
+    --nav-sub-text-size-tab: 15px;
+    --nav-sub-text-size-mob: 15px;
+
 
     /* ===== Line Height ==== */
 
@@ -185,6 +190,7 @@
     /* Nav */
     --nav-text-line: 1;
     --nav-selected-page-line: 1;
+    --nav-sub-text-line: 1;
 
 
     /* ==== Letter Spacing ==== */
@@ -197,6 +203,7 @@
     /* Nav */
     --nav-text-space: 1.1px;
     --nav-selected-page-space: 1.1px;
+    --nav-sub-text-space: 1.1px;
 
 }
 
@@ -223,11 +230,13 @@
 .eyebrow-booking,
 .textbutton,
 .nav-text,
-.nav-selected-page {
+.nav-selected-page,
+.nav-sub-text {
     font-family: var(--font-heading);
     font-weight: normal;
 }
 
+p,
 .paragraph,
 .reviewer-description {
     font-family: var(--font-paragraph);
@@ -350,12 +359,14 @@
 }
 
 p {
+    font-family: var(--font-paragraph);
     color: var(--paragraph-color);
     font-size: var(--paragraph-size);
     line-height: var(--paragraph-line);
 }
 
 .paragraph {
+    font-family: var(--font-paragraph);
     color: var(--paragraph-color);
     font-size: var(--paragraph-size);
     line-height: var(--paragraph-line);
@@ -364,6 +375,7 @@ p {
 /* P */
 
 .reviewer-description {
+    font-family: var(--font-paragraph);
     color: var(--paragraph-color);
     font-size: var(--reviewer-description-size);
     line-height: var(--reviewer-description-line);
@@ -383,6 +395,14 @@ p {
     font-size: var(--nav-selected-page-size);
     line-height: var(--nav-selected-page-line);
     letter-spacing: var(--nav-selected-page-space);
+    text-transform: uppercase;
+}
+
+.nav-sub-text {
+    color: var(--nav-sub-text);
+    font-size: var(--nav-sub-text-size);
+    line-height: var(--nav-sub-text-line);
+    letter-spacing: var(--nav-sub-text-space);
     text-transform: uppercase;
 }
 
@@ -509,6 +529,12 @@ p {
         color: var(--text-button);
         font-size: var(--text-button-size-tab);
         line-height: var(--text-button-line);
+    }
+
+    p {
+        color: var(--paragraph-color);
+        font-size: var(--paragraph-size-tab);
+        line-height: var(--paragraph-line);
     }
 
     .paragraph {
@@ -660,6 +686,12 @@ p {
         color: var(--text-button);
         font-size: var(--text-button-size-mob);
         line-height: var(--text-button-line);
+    }
+
+    p {
+        color: var(--paragraph-color);
+        font-size: var(--paragraph-size-mob);
+        line-height: var(--paragraph-line);
     }
 
     .paragraph {

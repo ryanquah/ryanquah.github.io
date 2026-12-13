@@ -134,7 +134,7 @@ button {
     /* === SHARED BUTTON STYLES === */
     .btn-nav {
         background-color: transparent;
-        margin-left: 0;
+        margin-left: -10px;
         margin-top: 15px;
         /* to remove the orange button animation*/
     }
