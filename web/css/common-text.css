@@ -332,6 +332,14 @@ p,
     line-height: var(--hyperlink-text-line);
 }
 
+.paragraph-hover {
+    transition: color 0.3s ease;
+}
+
+.paragraph-hover:hover {
+    color: var(--hyperlink-text-hover);
+}
+
 .reviewer-name {
     color: var(--reviewer-name);
     font-size: var(--reviewer-name-size);

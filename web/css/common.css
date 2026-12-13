@@ -40,8 +40,11 @@
 
     /* Menu Button */
     --menu-button: #FEF4D9;
-}
 
+    /* ==TEXT LINKS== */
+    --hyperlink-text-hover: #BB8C68;
+
+}
 
 /* === Body === */
 body {
