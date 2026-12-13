@@ -352,18 +352,22 @@ p,
     color: var(--eyebrow-heading);
     font-size: var(--eyebrow-heading-size);
     line-height: var(--eyebrow-heading-line);
+    letter-spacing: var(--eyebrow-heading-space);
+    text-transform: uppercase;
 }
 
 .eyebrow-booking {
     color: var(--eyebrow-booking);
     font-size: var(--eyebrow-booking-size);
     line-height: var(--eyebrow-booking-line);
+    letter-spacing: var(--eyebrow-booking-space);
 }
 
 .textbutton {
     color: var(--text-button);
     font-size: var(--text-button-size);
     line-height: var(--text-button-line);
+    letter-spacing: var(--text-button-space);
 }
 
 p {
