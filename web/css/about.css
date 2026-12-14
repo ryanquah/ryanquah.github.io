@@ -321,3 +321,122 @@
     }
 
 }
+
+
+/* ======= Mobile ====== */
+@media (max-width: 766px) {
+    .main-story {
+        margin: 20px 48px;
+        flex-direction: column;
+    }
+
+    .main-image,
+    .main-content {
+        width: 100%;
+        max-width: none;
+    }
+
+    .main-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        padding-left: 0;
+    }
+
+    .main-top .title-main {
+        margin: 20px 0px;
+        margin-top: -35px;
+    }
+
+    .main-top .eyebrow-heading {
+        margin: 15px 0px;
+    }
+
+    .main-top .eyebrow-heading {
+        padding-bottom: 35px;
+    }
+
+    .main-content p {
+        max-width: none;
+        margin-bottom: 15px;
+    }
+
+    .main-top .title-main br {
+        display: none;
+    }
+
+    /* === Experience === */
+
+    .experience {
+        flex-direction: column;
+        min-height: 70vh;
+        padding: 60px 0px;
+    }
+
+    .experience-part {
+        max-width: none;
+        align-items: center;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .experience-part img {
+        width: 85px;
+        height: 85px;
+        object-fit: contain;
+    }
+
+
+    /* Culinary Team */
+    .cul-chefs {
+        width: calc(50% - 10px);
+    }
+
+    .cul-chefs img {
+        margin-bottom: 15px;
+    }
+
+    .cul-chefs p {
+        margin-bottom: 15px;
+    }
+
+    /* === Service banner === */
+    .service-frame {
+        justify-content: flex-end;
+    }
+
+    .service-align {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .service-title {
+        max-width: 100%;
+    }
+
+
+
+    /* === Gallery === */
+    .gallery-title p {
+        max-width: none;
+    }
+
+    .gallery-img {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .gallery-right {
+        gap: 20px;
+    }
+
+    .gallery-small {
+        gap: 20px;
+    }
+
+}
