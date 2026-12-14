@@ -1,0 +1,237 @@
+header {
+    position: absolute;
+    width: 100%;
+}
+
+.menu-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 611px;
+    padding-top: 140px;
+    background-image: url("../images/home/food-hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.menu-hero-subtitle {
+    margin-top: 28px;
+}
+
+.menu-hero-text {
+    max-width: 540px;
+    margin-top: 40px;
+}
+
+.menu-signature {
+    padding: 150px 123px 75px 123px;
+}
+
+.menu-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.signature-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.menu-signature-title {
+    max-width: 460px;
+    margin-top: 13px;
+}
+
+.menu-signature-text {
+    max-width: 440px;
+    margin-top: 40px;
+}
+
+.dish-cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 76px;
+}
+
+.dish-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 370px;
+}
+
+.dish-card .item-name {
+    margin-top: 34px;
+}
+
+.dish-card .item-price {
+    margin-top: 16px;
+}
+
+.dish-card p {
+    max-width: 310px;
+    margin-top: 10px;
+}
+
+
+.item-name {
+    text-transform: uppercase;
+}
+
+.menu-line {
+    height: 4px;
+    margin-top: 32px;
+    border-top: 1px solid var(--btn-inverse-border);
+    border-bottom: 1px solid var(--btn-inverse-border);
+}
+
+.menu-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-text {
+    margin-top: 14px;
+}
+
+.menu-items {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 55px;
+}
+
+
+.menu-starters {
+    display: flex;
+    gap: 118px;
+    margin: 0 123px;
+    padding: 150px 0;
+}
+
+.starters-images {
+    display: flex;
+    gap: 60px;
+}
+
+.image-frame {
+    position: relative;
+}
+
+.frame-box {
+    position: absolute;
+    left: 10px;
+    width: 300px;
+    height: 509px;
+    border: 1px solid var(--btn-inverse-border);
+}
+
+.frame-up {
+    top: -10px;
+}
+
+.frame-down {
+    top: 10px;
+}
+
+.starters-list {
+    flex: 1;
+    margin-top: 36px;
+}
+
+.starters-list .item-text {
+    margin-top: 5px;
+}
+
+.menu-appetizers {
+    padding: 0 123px 150px 123px;
+}
+
+.appetizer-columns {
+    display: flex;
+    gap: 70px;
+    margin-top: 60px;
+}
+
+.appetizer-column {
+    flex: 1;
+}
+
+.appetizer-row {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.row-line {
+    margin-bottom: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #263235;
+}
+
+.appetizer-text {
+    flex: 1;
+    margin-top: 7px;
+}
+
+
+.menu-salads {
+    background-color: var(--background-color-section);
+}
+
+.salads-columns {
+    display: flex;
+    gap: 30px;
+    margin: 0 123px;
+    padding: 150px 0;
+}
+
+.salads-column {
+    flex: 1;
+}
+
+
+.menu-drinks {
+    display: flex;
+    align-items: center;
+    height: 800px;
+    padding: 15px 123px 0 123px;
+    background-image: url("../images/home/drinks&dessert-banner.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.menu-drinks-content {
+    max-width: 556px;
+}
+
+.menu-drinks-eyebrow {
+    margin-top: 36px;
+}
+
+.short-line {
+    width: 50px;
+    height: 1px;
+    margin-top: 26px;
+    background-color: var(--btn-inverse-border);
+}
+
+.menu-drinks-text {
+    margin-top: 23px;
+}
+
+.menu-drinks .btn-common {
+    display: block;
+    margin-top: 22px;
+    padding: 19px 30px;
+    text-transform: none;
+}
