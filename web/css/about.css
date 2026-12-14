@@ -21,7 +21,7 @@
     flex-direction: column;
 }
 
-.title-main {
+.main-top .title-main {
     margin-top: -10px;
 }
 
@@ -115,4 +115,37 @@
 
 .cul-chefs h5 {
     margin-bottom: 5px;
+}
+
+
+/* === Service banner === */
+
+.service-banner {
+    background-image: linear-gradient(var(--banner-opacity)), url(../images/about/servicebanner.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 38.5vw;
+    /* scales down with responsive */
+    padding: 10px;
+}
+
+.service-frame {
+    min-height: 38.5vw;
+    padding: 60px;
+    border: 1px solid var(--img-frame);
+    display: flex;
+    align-items: flex-end;
+}
+
+.service-align {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    /* give a gap before fully collide the button */
+}
+
+.service-title {
+    max-width: 55vw;
 }

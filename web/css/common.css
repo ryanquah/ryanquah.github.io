@@ -48,6 +48,10 @@
     --line-seperator: #BB8C68;
     --img-frame: #BB8C68;
 
+    /* ==Banner== */
+    --banner-opacity: rgba(0, 0, 0, 0.3);
+
+
 }
 
 /* === Body === */
