@@ -1,0 +1,151 @@
+/* === Hero Banner === */
+
+.main-story {
+    display: flex;
+    margin: 130px 110px;
+    justify-content: space-around;
+}
+
+.main-image {
+    max-width: 630px;
+}
+
+.main-image img {
+    width: 100%;
+    height: auto;
+}
+
+.main-content {
+    padding-left: 70px;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-top .title-main {
+    margin-top: -10px;
+}
+
+.main-bottom {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    flex: 1;
+}
+
+.eyebrow-heading {
+    padding-top: -5px;
+}
+
+.main-bottom p {
+    border-top: 3px double var(--line-seperator);
+    /* two lines*/
+    padding-top: 35px;
+}
+
+.main-content p {
+    max-width: 560px;
+    margin-bottom: 35px;
+}
+
+/* === Experience === */
+
+.experience {
+    background-color: var(--background-color-section);
+    align-items: center;
+    display: flex;
+    justify-content: space-evenly;
+    min-height: 60vh;
+}
+
+.experience-part {
+    max-width: 300px;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.experience-part img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+/* === Culinary Team === */
+.cul {
+    margin: 150px 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cul-title {
+    text-align: center;
+    max-width: 680px;
+}
+
+.cul-title p {
+    margin: 35px;
+}
+
+.cul-title h1 {
+    margin-bottom: 50px;
+}
+
+.cul-team {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 10px;
+    /* make sure img won't stick together when resize*/
+}
+
+.cul-chefs {
+    display: flex;
+    flex-direction: column;
+}
+
+.cul-chefs img {
+    width: 100%;
+    height: auto;
+    max-width: 320px;
+    margin-bottom: 30px;
+}
+
+.cul-chefs h5 {
+    margin-bottom: 5px;
+}
+
+
+/* === Service banner === */
+
+.service-banner {
+    background-image: linear-gradient(var(--banner-opacity)), url(../images/about/servicebanner.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 38.5vw;
+    /* scales down with responsive */
+    padding: 10px;
+}
+
+.service-frame {
+    min-height: 38.5vw;
+    padding: 60px;
+    border: 1px solid var(--img-frame);
+    display: flex;
+    align-items: flex-end;
+}
+
+.service-align {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    /* give a gap before fully collide the button */
+}
+
+.service-title {
+    max-width: 55vw;
+}

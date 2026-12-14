@@ -243,6 +243,17 @@ p,
     font-weight: normal;
 }
 
+.title-main,
+.eyebrow-heading,
+.eyebrow-booking,
+.sub-title,
+.reviewer-name,
+.nav-text,
+.nav-selected-page,
+.nav-sub-text {
+    text-transform: uppercase;
+}
+
 
 /* H1 */
 
@@ -352,18 +363,21 @@ p,
     color: var(--eyebrow-heading);
     font-size: var(--eyebrow-heading-size);
     line-height: var(--eyebrow-heading-line);
+    letter-spacing: var(--eyebrow-heading-space);
 }
 
 .eyebrow-booking {
     color: var(--eyebrow-booking);
     font-size: var(--eyebrow-booking-size);
     line-height: var(--eyebrow-booking-line);
+    letter-spacing: var(--eyebrow-booking-space);
 }
 
 .textbutton {
     color: var(--text-button);
     font-size: var(--text-button-size);
     line-height: var(--text-button-line);
+    letter-spacing: var(--text-button-space);
 }
 
 p {
@@ -395,7 +409,6 @@ p {
     font-size: var(--nav-text-size);
     line-height: var(--nav-text-line);
     letter-spacing: var(--nav-text-space);
-    text-transform: uppercase;
 }
 
 .nav-selected-page {
@@ -403,7 +416,6 @@ p {
     font-size: var(--nav-selected-page-size);
     line-height: var(--nav-selected-page-line);
     letter-spacing: var(--nav-selected-page-space);
-    text-transform: uppercase;
 }
 
 .nav-sub-text {
@@ -411,7 +423,6 @@ p {
     font-size: var(--nav-sub-text-size);
     line-height: var(--nav-sub-text-line);
     letter-spacing: var(--nav-sub-text-space);
-    text-transform: uppercase;
 }
 
 /* TEXT FIELD */
