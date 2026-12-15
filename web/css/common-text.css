@@ -24,7 +24,7 @@
     --title-footer: #FEF4D9;
     --title-booking: #1F242E;
     --title-section-end: #0B1315;
-    --title-animation: #0B1315;
+    --title-animation: #BABABA;
     --sub-title: #FEF4D9;
     --title-inquiry: #93918B;
 
@@ -212,7 +212,6 @@
 /* == Desktop == */
 /* Font Family */
 .title-quote,
-.title-animation,
 .title-animation,
 .title-section-end,
 .title-main,
