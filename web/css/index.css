@@ -188,7 +188,9 @@
     height: auto;
 }
 
-
+.chefdetails h3 {
+    margin: 8px 0 4px;
+}
 
 /* == INSTAGRAM POSTS ==*/
 
