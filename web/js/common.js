@@ -10,3 +10,16 @@ toggleButton.addEventListener("click", () => {
         toggleButton.innerHTML = "&#9776;"; // ☰ (hamburger)
     }
 });
+
+//Header animation
+gsap.from("header", {
+    opacity: 0,
+    delay: 0.2,
+    duration: 1,
+    ease: "power2.out"
+});
+
+
+//Basic Animation (section)
+
+

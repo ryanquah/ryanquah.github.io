@@ -264,11 +264,11 @@
         </a>
     </div>
 
-    <div class="">
-        <h1>CULINARY BLISS CORNER</h1>
+    <div>
+        <h1 class="title-animation"> CULINARY BLISS CORNER </h1>
     </div>
 
-    <section class="chefteam">
+    <section class=" chefteam">
         <div class="cheftitle">
             <h3 class="eyebrow-heading">CULINARY DREAM TEAM</h3>
             <h2 class="title-main">THE CHEFS WHO MAKE IT ALL HAPPEN</h2>
@@ -315,7 +315,8 @@
 
             <div class="footer-brand">
                 <img src="images/home/main logo.png" alt="Elementra logo">
-                <p>Elementra is a forward-thinking creative digital agency dedicated to transforming brands through
+                <p>Elementra is a forward-thinking creative digital agency dedicated to transforming brands
+                    through
                     innovative and strategic marketing solutions.</p>
             </div>
 
@@ -384,7 +385,33 @@
         </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
     <script src="js/common.js"></script>
+    <script>
+        // Hero Banner animation
+
+        gsap.from(".herobanner", {
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            ease: "power2.out"
+        });
+
+        // Background text animation
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.from(".title-section-end", {
+            scrollTrigger: {
+                y: 50,
+                duration: 1,
+                trigger: ".herobanner",
+                start: "60% center",
+            },
+            opacity: 0
+        });
+    </script>
+
 </body>
 
 </html>
