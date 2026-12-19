@@ -235,3 +235,123 @@ header {
     padding: 19px 30px;
     text-transform: none;
 }
+
+
+@media (max-width: 1280px) {
+    .menu-hero {
+        height: 513px;
+        padding-top: 125px;
+    }
+
+    .menu-hero-subtitle {
+        margin-top: 0;
+    }
+
+    .menu-hero-text {
+        margin-top: 20px;
+    }
+
+    .menu-signature {
+        padding: 100px 80px;
+    }
+
+    .menu-signature-title {
+        margin-top: 23px;
+    }
+
+    .menu-signature-text {
+        margin-top: 49px;
+    }
+
+    .dish-cards {
+        gap: 40px;
+        margin-top: 56px;
+    }
+
+    .dish-card {
+        flex: 1;
+        width: auto;
+    }
+
+    .dish-card img {
+        width: 100%;
+    }
+
+    .menu-line {
+        height: 3px;
+        margin-top: 17px;
+    }
+
+    .item-text {
+        margin-top: 4px;
+    }
+
+    .menu-items {
+        gap: 20px;
+        margin-top: 25px;
+    }
+
+    .menu-starters {
+        gap: 30px;
+        margin: 0 30px;
+        padding: 95px 0;
+    }
+
+    .starters-images {
+        gap: 30px;
+    }
+
+    .image-frame img {
+        width: 282px;
+        height: 380px;
+        object-fit: cover;
+    }
+
+    .frame-box {
+        width: 282px;
+        height: 380px;
+    }
+
+    .starters-list {
+        margin-top: 56px;
+    }
+
+    .starters-list .item-text {
+        margin-top: 3px;
+    }
+
+    .menu-appetizers {
+        padding: 0 30px 95px 30px;
+    }
+
+    .appetizer-columns {
+        gap: 40px;
+        margin-top: 38px;
+    }
+
+    .appetizer-row {
+        gap: 20px;
+    }
+
+    .appetizer-row img {
+        width: 90px;
+    }
+
+    .appetizer-text {
+        margin-top: 0;
+    }
+
+    .row-line {
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+    }
+
+    .salads-columns {
+        margin: 0 30px;
+        padding: 95px 0;
+    }
+
+    .menu-drinks {
+        padding: 15px 64px 0 64px;
+    }
+}
