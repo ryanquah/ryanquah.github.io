@@ -356,6 +356,36 @@ header {
 }
 
 
+@media (max-width: 1134px) {
+    .menu-starters {
+        flex-direction: column;
+    }
+
+    .starters-list {
+        margin-top: 0;
+    }
+
+    .appetizer-columns {
+        flex-direction: column;
+    }
+}
+
+
+@media (max-width: 960px) {
+    .dish-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 100px;
+        margin-top: 60px;
+    }
+
+    .dish-card {
+        flex: none;
+        width: 370px;
+    }
+}
+
+
 @media (max-width: 766px) {
 
     .menu-hero-text {
@@ -372,18 +402,6 @@ header {
 
     .menu-signature-text {
         margin-top: 15px;
-    }
-
-    .dish-cards {
-        flex-direction: column;
-        align-items: center;
-        gap: 100px;
-        margin-top: 60px;
-    }
-
-    .dish-card {
-        flex: none;
-        width: 370px;
     }
 
     .menu-line {
@@ -404,8 +422,6 @@ header {
     }
 
     .menu-starters {
-        flex-direction: column;
-        gap: 30px;
         margin: 0 20px;
         padding: 65px 0;
     }
@@ -441,7 +457,6 @@ header {
     }
 
     .appetizer-columns {
-        flex-direction: column;
         gap: 51px;
         margin-top: 0;
     }
