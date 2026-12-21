@@ -160,3 +160,106 @@
     gap: 35px;
     padding: 50px 0;
 }
+
+
+
+/* ======= Tablet ====== */
+@media (max-width: 1280px) {
+    /* === Location === */
+
+    .location {
+        margin: 80px 45px;
+    }
+
+    .location-list {
+        display: flex;
+        flex-direction: column;
+        gap: 45px;
+    }
+
+    .location-row,
+    .location-row-reverse {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .location-img,
+    .location-text {
+        width: 100%;
+    }
+
+    .location-img img {
+        width: 100%;
+        height: auto;
+    }
+
+    .location-text {
+        text-align: center;
+        align-items: center;
+        padding-left: 0;
+        padding-bottom: 50px;
+    }
+
+    .location-text p {
+        max-width: 40%;
+    }
+
+    /* === Accessibility === */
+
+    .access {
+        padding: 90px 45px;
+    }
+
+
+    .access-ways {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 100px;
+    }
+
+
+    .access-points p {
+        max-width: 65%;
+    }
+
+    /* === Open Hours === */
+
+    .open {
+        padding: 120px 45px;
+    }
+}
+
+
+
+/* ======= Mobile ====== */
+@media (max-width: 766px) {
+
+    /* === Welcome === */
+    .main-welcome p {
+        max-width: 100%;
+        padding: 35px 20px;
+    }
+
+    /* === Location === */
+    .location-text p {
+        max-width: 70%;
+    }
+
+    /* === Open Hours === */
+
+    .open {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+
+    .open-divider {
+        border-right: none;
+        border-bottom: 1px solid var(--divider-line);
+        padding-bottom: 40px;
+    }
+
+
+
+}
