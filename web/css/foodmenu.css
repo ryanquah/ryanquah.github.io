@@ -81,16 +81,11 @@ header {
     max-width: 310px;
 }
 
-
-.item-name {
-    text-transform: uppercase;
-}
-
 .menu-line {
     height: 4px;
     margin-top: 32px;
-    border-top: 1px solid var(--btn-inverse-border);
-    border-bottom: 1px solid var(--btn-inverse-border);
+    border-top: 1px solid var(--divider-line);
+    border-bottom: 1px solid var(--divider-line);
 }
 
 .menu-item-top {
@@ -109,7 +104,6 @@ header {
     gap: 30px;
     margin-top: 55px;
 }
-
 
 .menu-starters {
     display: flex;
@@ -175,14 +169,13 @@ header {
 .row-line {
     margin-bottom: 25px;
     padding-bottom: 25px;
-    border-bottom: 1px solid #263235;
+    border-bottom: 1px solid var(--divider-line);
 }
 
 .appetizer-text {
     flex: 1;
     margin-top: 7px;
 }
-
 
 .menu-salads {
     background-color: var(--background-color-section);
@@ -198,7 +191,6 @@ header {
 .salads-column {
     flex: 1;
 }
-
 
 .menu-drinks {
     display: flex;
@@ -222,7 +214,7 @@ header {
     width: 50px;
     height: 1px;
     margin-top: 26px;
-    background-color: var(--btn-inverse-border);
+    background-color: var(--divider-line);
 }
 
 .menu-drinks-text {
@@ -356,7 +348,6 @@ header {
     }
 }
 
-
 @media (max-width: 1134px) {
     .menu-starters {
         flex-direction: column;
@@ -370,7 +361,6 @@ header {
         flex-direction: column;
     }
 }
-
 
 @media (max-width: 960px) {
     .dish-cards {
@@ -429,11 +419,6 @@ header {
 
     .image-frame {
         flex: 1;
-    }
-
-    .image-frame img {
-        width: 100%;
-        height: auto;
     }
 
     .frame-box {
