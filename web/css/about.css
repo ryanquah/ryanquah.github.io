@@ -37,7 +37,7 @@
 }
 
 .main-bottom p {
-    border-top: 3px double var(--line-seperator);
+    border-top: 3px double var(--divider-line);
     /* two lines*/
     padding-top: 35px;
 }
@@ -104,6 +104,7 @@
 .cul-chefs {
     display: flex;
     flex-direction: column;
+    flex: 1;
 }
 
 .cul-chefs img {

@@ -1,0 +1,162 @@
+/* === Welcome === */
+
+.main-welcome {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    padding: 35px 0px;
+}
+
+
+.main-welcome-title .title-line {
+    width: 20vw;
+    border-bottom: 1px solid var(--line-seperator);
+    margin: 20px auto;
+}
+
+
+.main-welcome-image {
+    width: 100%;
+}
+
+.main-welcome-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 35px;
+
+}
+
+.main-welcome p {
+    max-width: 70%;
+    padding: 35px 20px;
+}
+
+
+
+/* === Location === */
+
+.location {
+    margin: 130px 70px;
+}
+
+.location-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.location-title .eyebrow-heading {
+    margin-bottom: 15px;
+}
+
+.location-row {
+    display: flex;
+}
+
+.location-row-reverse {
+    flex-direction: row-reverse;
+}
+
+.location-img,
+.location-text {
+    flex: 1;
+}
+
+.location-img img {
+    display: block;
+    width: 44.5vw;
+    height: auto;
+}
+
+.location-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-left: 10%;
+}
+
+.location-text .sub-title {
+    margin-bottom: 20px;
+    text-transform: none;
+}
+
+.location-text p {
+    max-width: 70%;
+    margin-bottom: 30px;
+}
+
+
+
+/* === Accessibility === */
+
+.access {
+    background-color: var(--background-color-section);
+    padding: 90px 70px;
+    display: flex;
+    flex-direction: column;
+}
+
+.access-title {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.access-title .title-main {
+    margin-bottom: 10px;
+}
+
+.access-ways {
+    display: flex;
+    justify-content: space-between;
+}
+
+.access-points {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.access-points .title-section {
+    margin-bottom: 15px;
+}
+
+.access-points p {
+    max-width: 75%;
+    margin-bottom: 25px;
+}
+
+
+
+/* === Open Hours === */
+
+.open {
+    padding: 120px 70px;
+    display: flex;
+}
+
+.open-hours {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.open-divider {
+    border-right: 1px solid var(--divider-line);
+}
+
+.open-hours .eyebrow-heading {
+    margin-bottom: 20px;
+}
+
+.open-details {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    padding: 50px 0;
+}
