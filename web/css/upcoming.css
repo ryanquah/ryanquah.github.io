@@ -5,3 +5,217 @@
     background-repeat: no-repeat;
 
 }
+
+.herobanner {
+    text-align: center;
+    margin: 50px 0 200px;
+}
+
+.herotitletop {
+    position: relative;
+    bottom: 1vw;
+    right: 6vw;
+    width: 50%;
+}
+
+.herotitlebottom {
+    position: relative;
+    top: 1vw;
+    left: 39vw;
+    width: 50%;
+}
+
+.heroimgright,
+.heroimgmiddle,
+.heroimgleft {
+    position: relative;
+    display: inline-block;
+}
+
+.herobanner img {
+    display: block;
+    width: 100%;
+}
+
+.heroimgleft {
+    width: 20vw;
+    top: 8vw;
+    left: 6vw;
+    z-index: 100;
+
+}
+
+.heroimgmiddle {
+    width: 48vw;
+    z-index: 99;
+}
+
+.heroimgright {
+    width: 18vw;
+    top: -17vw;
+    left: -6vw;
+    z-index: 101;
+}
+
+.hero-imgframe {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    bottom: 10px;
+    left: 10px;
+}
+
+.hero-imgframe.down {
+    position: absolute;
+    top: 10px;
+    right: -10px;
+    bottom: -10px;
+    left: 10px;
+}
+
+.title-section-end {
+    line-height: 0.62;
+    overflow: hidden;
+    font-size: 16.6vw;
+}
+
+/* ==UPCOMING EVENT== */
+
+.upcoming {
+    display: flex;
+    align-items: center;
+    gap: 5vw;
+    padding: 5vw;
+}
+
+.upcomingdetails {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.upcomingdetails h1,
+.upcomingdetails h2,
+.upcomingdetails p,
+.upcomingdetails h3 {
+    width: 70%;
+    padding: 0 0 0 100px;
+}
+
+.upcomingimg {
+    display: block;
+    width: 100%;
+    position: relative;
+
+
+}
+
+.upcomingimg .imgframe {
+    position: absolute;
+    top: 10px;
+    right: -10px;
+    bottom: -10px;
+    left: 10px;
+}
+
+/* ==GREATEST DEALS== */
+
+.greatestdeals {
+    background-image: url("../images/upcoming/upcoming3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    min-height: 30vw;
+    padding: 4vw;
+    outline: 1px solid var(--img-frame);
+    outline-offset: -10px;
+}
+
+.greatestdeals h2 {
+    width: 50%;
+}
+
+/* ==PAST PROMOTION= = */
+
+.pastpromo {
+    padding: 0 8vw;
+    margin: 10vw 5vw;
+}
+
+
+.pastpromopics {
+    display: flex;
+    gap: 3vw;
+    align-items: flex-start;
+}
+
+.pastpromopic {
+    flex: 1;
+    position: relative;
+    padding: 0;
+}
+
+.pastpromopic img {
+    display: block;
+    width: 100%;
+}
+
+.past-imgframe {
+    position: absolute;
+    top: 10px;
+    right: -10px;
+    bottom: -10px;
+    left: 10px;
+}
+
+.past-imgframeup {
+    position: absolute;
+    top: -10px;
+    right: 10px;
+    bottom: 10px;
+    left: -10px;
+}
+
+.pastpromopic.left {
+    flex: 0.7;
+}
+
+.pastpromopic.right {
+    margin-top: 12vw;
+}
+
+
+/* ==CHEF IN CHARGE ==*/
+
+.chefincharge {
+    display: flex;
+    align-items: center;
+    gap: 5vw;
+    padding: 5vw 8vw;
+}
+
+.chefdetails {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.chefimg {
+    position: relative;
+}
+
+.chefimg img {
+    display: block;
+    width: 100%;
+}
+
+.chef-imgframe {
+    position: absolute;
+    top: 10px;
+    right: -10px;
+    bottom: -10px;
+    left: 10px;
+}
