@@ -122,11 +122,9 @@ button {
 
 .btn-inverse:hover {
     background-color: var(--btn-inverse-background-hover);
-}
-
-.btn-inverse:hover .nav-text {
     color: var(--btn-inverse-text-hover);
 }
+
 
 .btn-book {
     padding: 15px 40px;

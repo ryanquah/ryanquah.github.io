@@ -406,11 +406,12 @@
     <script>
         // Hero Banner animation
 
-        gsap.from(".herobanner", {
+        gsap.from(".herobanner > div", {
             y: 50,
             opacity: 0,
             duration: 1,
-            ease: "power2.out"
+            ease: "power2.out",
+            stagger: 0.2,
         });
 
         // Background text animation
@@ -421,6 +422,19 @@
                 duration: 1,
                 trigger: ".herobanner",
                 start: "60% center",
+                ease: "power2.out",
+            },
+            opacity: 0
+        });
+
+        gsap.from(".welcome>div", {
+            scrollTrigger: {
+                y: 50,
+                duration: 1,
+                trigger: ".herobanner",
+                start: "60% center",
+                ease: "power2.out",
+                stagger: 1,
             },
             opacity: 0
         });
