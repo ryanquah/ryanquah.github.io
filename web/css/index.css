@@ -92,7 +92,8 @@
 }
 
 
-.welcome>div {
+.welcomeimg,
+.welcome-content {
     flex: 1;
 }
 
@@ -178,7 +179,7 @@
     padding: 50px 0;
 }
 
-.chef-list>div {
+.chefdetails {
     flex: 1;
 }
 
@@ -315,6 +316,10 @@
 
     .feature-card {
         min-height: 350px;
+    }
+
+    .cheftitle {
+        width: 70%;
     }
 
     .instagrampic {

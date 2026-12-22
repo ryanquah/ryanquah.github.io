@@ -2,7 +2,6 @@
     background-image: url("../images/home/elementrabg.jpg");
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
 
 }
 
@@ -66,7 +65,6 @@
 }
 
 .hero-imgframe.down {
-    position: absolute;
     top: 10px;
     right: -10px;
     bottom: -10px;
@@ -103,7 +101,6 @@
 }
 
 .upcomingimg {
-    display: block;
     width: 100%;
     position: relative;
 
@@ -124,7 +121,6 @@
     background-image: url("../images/upcoming/upcoming3.jpg");
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
@@ -155,7 +151,6 @@
 .pastpromopic {
     flex: 1;
     position: relative;
-    padding: 0;
 }
 
 .pastpromopic img {
