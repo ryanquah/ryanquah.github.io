@@ -46,9 +46,7 @@ header {
 
 /* === Submenu === */
 
-.has-submenu {
-    position: relative;
-}
+.has-submenu {}
 
 .submenu {
     opacity: 0;
