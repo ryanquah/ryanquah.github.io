@@ -308,7 +308,7 @@ header {
         margin-top: 56px;
     }
 
-    .starters-list .item-text {
+    .item-text {
         margin-top: 3px;
     }
 
@@ -421,14 +421,16 @@ header {
         flex: 1;
     }
 
+    .image-frame img {
+        width: 100%;
+        height: auto;
+    }
+
     .frame-box {
         width: 100%;
         height: 100%;
     }
 
-    .starters-list {
-        margin: 0 0 0 10px;
-    }
 
     .starters-list .menu-items {
         gap: 18px;
