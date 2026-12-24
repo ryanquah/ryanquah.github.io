@@ -13,7 +13,7 @@
 .herotitletop {
     position: relative;
     bottom: 1vw;
-    right: 6vw;
+    right: 4vw;
     width: 50%;
 }
 
@@ -138,13 +138,16 @@
 
 .pastpromo {
     padding: 0 8vw;
-    margin: 10vw 5vw;
+    margin: 7vw 5vw 10vw;
 }
 
+.pasttitle {
+    margin: 0 0 30px;
+}
 
 .pastpromopics {
     display: flex;
-    gap: 3vw;
+    gap: 10vw;
     align-items: flex-start;
 }
 
@@ -174,12 +177,9 @@
     left: -10px;
 }
 
-.pastpromopic.left {
-    flex: 0.7;
-}
 
 .pastpromopic.right {
-    margin-top: 12vw;
+    margin-top: 18vw;
 }
 
 

@@ -1,0 +1,87 @@
+.hero {
+    background-image: url("../images/home/elementrabg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+/* ==HERO SECTION==*/
+
+.herobanner {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 3vw 8vw 4vw 8vw;
+}
+
+.hero-imgframe {
+
+    position: absolute;
+    top: 10px;
+    right: -10px;
+    bottom: -10px;
+    left: 10px;
+
+}
+
+.heroimg {
+    position: relative;
+}
+
+.heroimg img {
+    position: relative;
+    width: 42vw;
+}
+
+/*==DECEMBER EDITION==*/
+
+
+.decemberedition {
+    outline: 1px solid var(--img-frame);
+    outline-offset: -10px;
+    background-color: var(--background-color-promo);
+    min-height: 28vw;
+    padding: 5vw 8vw;
+
+    /*=center items vertically and horizontally centered =*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+
+
+/*==FOOD MENU==*/
+
+.fooditems {
+    display: flex;
+}
+
+
+/*==DRINKS MENU==*/
+
+.drinkitems {
+    display: flex;
+}
+
+/*==REVIEW==*/
+
+/*==BOOK NOW==*/
+
+.booknow {
+    background-image: url("../images/limited/limited4.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    outline: 1px solid var(--img-frame);
+    outline-offset: -10px;
+
+}
+
+.booking {
+    background-color: var(--booking-background-colour);
+    width: 50%;
+}

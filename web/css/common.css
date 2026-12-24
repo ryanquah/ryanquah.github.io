@@ -52,6 +52,9 @@
     /* ==Banner== */
     --banner-opacity: rgba(0, 0, 0, 0.3);
 
+    /* ==Booking== */
+    --booking-background-colour: white;
+
 
 }
 
