@@ -1,0 +1,135 @@
+/* === Venue === */
+
+.venue-banner {
+    background-image: linear-gradient(var(--banner-opacity)), url(../images/venue/main.jpg);
+    background-size: cover;
+    /* make sure img no repeat when scale out*/
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+    justify-content: flex-end;
+    min-height: 70vh
+}
+
+
+.venue-line {
+    border-bottom: 1px solid var(--divider-line);
+    margin: 20px;
+    padding-bottom: 20px;
+    width: 25%;
+}
+
+
+.venue-banner p {
+    max-width: 35%;
+}
+
+
+
+/* === Environment === */
+.env {
+    margin: 100px 0px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.env img {
+    margin: 35px 0px;
+    width: 100%;
+    height: auto;
+}
+
+.env p {
+    width: 60%;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+/* === Services === */
+
+.services {
+    background-color: var(--background-color-section);
+    padding: 100px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.service-title {
+    text-align: center;
+    max-width: 80%;
+    margin-bottom: 80px;
+}
+
+.service-row {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 60px;
+    width: 100%;
+}
+
+.service-row-reverse {
+    flex-direction: row-reverse;
+}
+
+.service-img {
+    flex: 2;
+}
+
+.service-img img {
+    width: 100%;
+    height: auto;
+}
+
+.service-box {
+    flex: 1;
+    border: 1px solid var(--divider-line);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.service-box .title-section {
+    text-transform: uppercase;
+    padding-bottom: 20px;
+}
+
+.service-box p {
+    margin-bottom: 25px;
+}
+
+
+
+/* === Quote === */
+
+.quote {
+    margin: 100px 80px;
+    display: flex;
+    height: 90vh;
+}
+
+.quote-img {
+    flex: 1.2;
+    background-image: url("../images/venue/quote.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.quote-banner {
+    flex: 1.8;
+    background-color: var(--background-color-section);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 0px 80px;
+    gap: 30px;
+}

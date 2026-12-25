@@ -27,6 +27,8 @@
     --title-animation: #263235;
     --sub-title: #FEF4D9;
     --title-inquiry: #93918B;
+    --quote-name: #FEF4D9;
+    --quote-text: #FEF4D9;
 
     /* Eyebrows & Paragraph */
     --eyebrow-heading: #FEF4D9;
@@ -81,6 +83,10 @@
     --review-banner-text-size-tab: 38px;
     --review-banner-text-size-mob: 26px;
 
+    --quote-text-text-size: 57px;
+    --quote-text-text-size-tab: 38px;
+    --quote-text-text-size-mob: 26px;
+
     --title-booking-size: 47px;
     --title-booking-size-tab: 36px;
     --title-booking-size-mob: 31px;
@@ -89,6 +95,10 @@
     --title-section-size: 35px;
     --title-section-size-tab: 28px;
     --title-section-size-mob: 26px;
+
+    --quote-name-size: 35px;
+    --quote-name-size-tab: 28px;
+    --quote-name-size-mob: 26px;
 
     /* H4 */
     --sub-title-size: 23px;
@@ -164,9 +174,11 @@
     --title-banner-line: 1;
     --review-banner-text-line: 1;
     --title-booking-line: 1;
+    --quote-text-line: 1;
 
     /* H3 */
     --title-section-line: 1;
+    --quote-name-line: 1;
 
     /* H4 */
     --sub-title-line: 1;
@@ -230,7 +242,9 @@
 .textbutton,
 .nav-text,
 .nav-selected-page,
-.nav-sub-text {
+.nav-sub-text,
+.quote-name,
+.quote-text {
     font-family: var(--font-heading);
     font-weight: normal;
 }
@@ -254,6 +268,10 @@ p,
     text-transform: uppercase;
 }
 
+.quote-name,
+.quote-text {
+    font-variant: small-caps;
+}
 
 /* H1 */
 
@@ -301,12 +319,24 @@ p,
     line-height: var(--title-booking-line);
 }
 
+.quote-text {
+    color: var(--quote-text);
+    font-size: var(--quote-text-text-size);
+    line-height: var(--quote-text-line);
+}
+
 /* H3 */
 
 .title-section {
     color: var(--title-section);
     font-size: var(--title-section-size);
     line-height: var(--title-section-line);
+}
+
+.quote-name {
+    color: var(--quote-name);
+    font-size: var(--quote-name-size);
+    line-height: var(--quote-name-line);
 }
 
 /* H4 */
@@ -433,157 +463,120 @@ p {
 }
 
 
+
+
 /* Tablet Dimension */
 
 @media (max-width: 1280px) {
     /* H1 */
 
     .title-quote {
-        color: var(--title-quote);
         font-size: var(--title-quote-size-tab);
-        line-height: var(--title-quote-line);
     }
 
     .title-animation {
-        color: var(--title-animation);
         font-size: var(--title-animation-size-tab);
-        line-height: var(--title-animation-line);
     }
 
     .title-section-end {
-        color: var(--title-section-end);
         font-size: var(--title-section-end-size-tab);
-        line-height: var(--title-section-end-line);
     }
 
     /* H2 */
 
     .title-main {
-        color: var(--title-main);
         font-size: var(--title-main-size-tab);
-        line-height: var(--title-main-line);
     }
 
     .title-banner {
-        color: var(--title-banner);
         font-size: var(--title-banner-size-tab);
-        line-height: var(--title-banner-line);
     }
 
     .review-banner-text {
-        color: var(--review-banner-text);
         font-size: var(--review-banner-text-size-tab);
-        line-height: var(--review-banner-text-line);
     }
 
     .title-booking {
-        color: var(--title-booking);
         font-size: var(--title-booking-size-tab);
-        line-height: var(--title-booking-line);
+    }
+
+    .quote-text {
+        font-size: var(--quote-text-text-size-tab);
     }
 
     /* H3 */
 
     .title-section {
-        color: var(--title-section);
         font-size: var(--title-section-size-tab);
-        line-height: var(--title-section-line);
+    }
+
+    .quote-name {
+        font-size: var(--quote-name-size-tab);
     }
 
     /* H4 */
 
     .sub-title {
-        color: var(--sub-title);
         font-size: var(--sub-title-size-tab);
-        line-height: var(--sub-title-line);
     }
 
     .reviewer-details {
-        color: var(--reviewer-details);
         font-size: var(--reviewer-details-size-tab);
-        line-height: var(--reviewer-details-line);
     }
 
     /* H5 */
 
     .title-footer {
-        color: var(--title-footer);
         font-size: var(--title-footer-size-tab);
-        line-height: var(--title-footer-line);
     }
 
     .title-inquiry {
-        color: var(--title-inquiry);
         font-size: var(--title-inquiry-size-tab);
-        line-height: var(--title-inquiry-line);
     }
 
     .hyperlink-text {
-        color: var(--hyperlink-text);
         font-size: var(--hyperlink-text-size-tab);
-        line-height: var(--hyperlink-text-line);
     }
 
     .reviewer-name {
-        color: var(--reviewer-name);
         font-size: var(--reviewer-name-size-tab);
-        line-height: var(--reviewer-name-line);
     }
 
     /* H6 */
 
     .eyebrow-heading {
-        color: var(--eyebrow-heading);
         font-size: var(--eyebrow-heading-size-tab);
-        line-height: var(--eyebrow-heading-line);
     }
 
     .eyebrow-booking {
-        color: var(--eyebrow-booking);
         font-size: var(--eyebrow-booking-size-tab);
-        line-height: var(--eyebrow-booking-line);
     }
 
     .textbutton {
-        color: var(--text-button);
         font-size: var(--text-button-size-tab);
-        line-height: var(--text-button-line);
     }
 
     p {
-        color: var(--paragraph-color);
         font-size: var(--paragraph-size-tab);
-        line-height: var(--paragraph-line);
     }
 
     .paragraph {
-        color: var(--paragraph-color);
         font-size: var(--paragraph-size-tab);
-        line-height: var(--paragraph-line);
     }
 
     /* P */
 
     .reviewer-description {
-        color: var(--paragraph-color);
         font-size: var(--reviewer-description-size-tab);
-        line-height: var(--reviewer-description-line);
     }
 
     /* Nav */
     .nav-text {
-        color: var(--nav-text);
         font-size: var(--nav-text-size-tab);
-        line-height: var(--nav-text-line);
-        letter-spacing: var(--nav-text-space);
-        text-transform: uppercase;
     }
 
     .nav-selected-page {
-        color: var(--nav-selected-page);
-        line-height: var(--nav-selected-page-line);
-        letter-spacing: var(--nav-selected-page-space);
-        text-transform: uppercase;
+        font-size: var(--nav-selected-page-size-tab);
     }
 }
 
@@ -595,150 +588,111 @@ p {
     /* H1 */
 
     .title-quote {
-        color: var(--title-quote);
         font-size: var(--title-quote-size-mob);
-        line-height: var(--title-quote-line);
     }
 
     .title-animation {
-        color: var(--title-animation);
         font-size: var(--title-animation-size-mob);
-        line-height: var(--title-animation-line);
     }
 
     .title-section-end {
-        color: var(--title-section-end);
         font-size: var(--title-section-end-size-mob);
-        line-height: var(--title-section-end-line);
     }
 
     /* H2 */
 
     .title-main {
-        color: var(--title-main);
         font-size: var(--title-main-size-mob);
-        line-height: var(--title-main-line);
     }
 
     .title-banner {
-        color: var(--title-banner);
         font-size: var(--title-banner-size-mob);
-        line-height: var(--title-banner-line);
     }
 
     .review-banner-text {
-        color: var(--review-banner-text);
         font-size: var(--review-banner-text-size-mob);
-        line-height: var(--review-banner-text-line);
     }
 
     .title-booking {
-        color: var(--title-booking);
         font-size: var(--title-booking-size-mob);
-        line-height: var(--title-booking-line);
+    }
+
+    .quote-text {
+        font-size: var(--quote-text-text-mob);
     }
 
     /* H3 */
 
     .title-section {
-        color: var(--title-section);
         font-size: var(--title-section-size-mob);
-        line-height: var(--title-section-line);
+    }
+
+    .quote-name {
+        font-size: var(--quote-name-size-mob);
     }
 
     /* H4 */
 
     .sub-title {
-        color: var(--sub-title);
         font-size: var(--sub-title-size-mob);
-        line-height: var(--sub-title-line);
     }
 
     .reviewer-details {
-        color: var(--reviewer-details);
         font-size: var(--reviewer-details-size-mob);
-        line-height: var(--reviewer-details-line);
     }
 
     /* H5 */
 
     .title-footer {
-        color: var(--title-footer);
         font-size: var(--title-footer-size-mob);
-        line-height: var(--title-footer-line);
     }
 
     .title-inquiry {
-        color: var(--title-inquiry);
         font-size: var(--title-inquiry-size-mob);
-        line-height: var(--title-inquiry-line);
     }
 
     .hyperlink-text {
-        color: var(--hyperlink-text);
         font-size: var(--hyperlink-text-size-mob);
-        line-height: var(--hyperlink-text-line);
     }
 
     .reviewer-name {
-        color: var(--reviewer-name);
         font-size: var(--reviewer-name-size-mob);
-        line-height: var(--reviewer-name-line);
     }
 
     /* H6 */
 
     .eyebrow-heading {
-        color: var(--eyebrow-heading);
         font-size: var(--eyebrow-heading-size-mob);
-        line-height: var(--eyebrow-heading-line);
     }
 
     .eyebrow-booking {
-        color: var(--eyebrow-booking);
         font-size: var(--eyebrow-booking-size-mob);
-        line-height: var(--eyebrow-booking-line);
     }
 
     .textbutton {
-        color: var(--text-button);
         font-size: var(--text-button-size-mob);
-        line-height: var(--text-button-line);
     }
 
     p {
-        color: var(--paragraph-color);
         font-size: var(--paragraph-size-mob);
-        line-height: var(--paragraph-line);
     }
 
     .paragraph {
-        color: var(--paragraph-color);
         font-size: var(--paragraph-size-mob);
-        line-height: var(--paragraph-line);
     }
 
     /* P */
 
     .reviewer-description {
-        color: var(--paragraph-color);
         font-size: var(--reviewer-description-size-mob);
-        line-height: var(--reviewer-description-line);
     }
 
     /* Nav */
     .nav-text {
-        color: var(--nav-text);
         font-size: var(--nav-text-size-mob);
-        line-height: var(--nav-text-line);
-        letter-spacing: var(--nav-text-space);
-        text-transform: uppercase;
     }
 
     .nav-selected-page {
-        color: var(--nav-selected-page);
-        line-height: var(--nav-selected-page-line);
-        letter-spacing: var(--nav-selected-page-space);
-        text-transform: uppercase;
+        font-size: var(--nav-selected-page-size-mob);
     }
 }
