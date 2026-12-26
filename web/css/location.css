@@ -162,6 +162,37 @@
 }
 
 
+/* === Banner === */
+
+.banner {
+    background-image: linear-gradient(var(--banner-opacity)), url(../images/location/banner.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 38.5vw;
+    padding: 10px;
+}
+
+.banner-frame {
+    min-height: 38.5vw;
+    padding: 60px;
+    border: 1px solid var(--img-frame);
+    display: flex;
+    align-items: flex-end;
+}
+
+.banner-align {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.banner-title {
+    max-width: 55vw;
+}
+
+
 
 /* ======= Tablet ====== */
 @media (max-width: 1280px) {
@@ -228,6 +259,12 @@
     .open {
         padding: 120px 45px;
     }
+
+    /* === Banner === */
+    .banner-frame {
+        padding: 20px;
+    }
+
 }
 
 
@@ -261,5 +298,19 @@
     }
 
 
+    /* === Banner === */
+    .banner-frame {
+        justify-content: flex-end;
+    }
+
+    .banner-align {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .banner-title {
+        max-width: 100%;
+    }
 
 }

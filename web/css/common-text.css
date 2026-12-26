@@ -618,7 +618,7 @@ p {
     }
 
     .quote-text {
-        font-size: var(--quote-text-text-mob);
+        font-size: var(--quote-text-text-size-mob);
     }
 
     /* H3 */
