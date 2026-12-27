@@ -1,6 +1,6 @@
-/* === Welcome === */
+/* === Main === */
 
-.main-welcome {
+.main {
     display: flex;
     align-items: center;
     text-align: center;
@@ -9,18 +9,18 @@
 }
 
 
-.main-welcome-title .title-line {
+.main-title .title-line {
     width: 20vw;
     border-bottom: 1px solid var(--line-seperator);
     margin: 20px auto;
 }
 
 
-.main-welcome-image {
+.main-image {
     width: 100%;
 }
 
-.main-welcome-image img {
+.main-image img {
     display: block;
     width: 100%;
     height: auto;
@@ -28,7 +28,7 @@
 
 }
 
-.main-welcome p {
+.main p {
     max-width: 70%;
     padding: 35px 20px;
 }
@@ -196,8 +196,8 @@
 
 /* ======= Tablet ====== */
 @media (max-width: 1280px) {
-    /* === Location === */
 
+    /* === Location === */
     .location {
         margin: 80px 45px;
     }
@@ -272,8 +272,8 @@
 /* ======= Mobile ====== */
 @media (max-width: 766px) {
 
-    /* === Welcome === */
-    .main-welcome p {
+    /* === Main === */
+    .main p {
         max-width: 100%;
         padding: 35px 20px;
     }

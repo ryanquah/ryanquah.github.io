@@ -130,13 +130,13 @@
         <button class="menu-toggle" id="menu-toggle" type="button">&#9776;</button>
     </header>
 
-    <section class="main-welcome">
-        <div class="main-welcome-title">
+    <section class="main">
+        <div class="main-title">
             <h2 class="title-main">Welcome to Elementra</h2>
             <div class="title-line"></div>
         </div>
 
-        <div class="main-welcome-image">
+        <div class="main-image">
             <img src="images/location/main.jpg" alt="Elementra outdoor dining">
         </div>
 
@@ -368,6 +368,75 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
     <script src="js/common.js"></script>
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Main Section
+        gsap.from(".main > div, .main p", {
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            ease: "power2.out",
+            stagger: 0.2,
+            scrollTrigger: {
+                trigger: ".main",
+                start: "top 80%",
+            }
+        });
+
+        // Location Section
+        gsap.from(".location-title, .location-row > div", {
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            ease: "power2.out",
+            stagger: 0.1,
+            scrollTrigger: {
+                trigger: ".location",
+                start: "top 80%",
+            }
+        });
+
+        // Access Section
+        gsap.from(".access-title, .access-points", {
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            ease: "power2.out",
+            stagger: 0.1,
+            scrollTrigger: {
+                trigger: ".access",
+                start: "top 80%",
+            }
+        });
+
+        // Open Section
+        gsap.from(".open-hours", {
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            ease: "power2.out",
+            stagger: 0.2,
+            scrollTrigger: {
+                trigger: ".open",
+                start: "top 70%",
+            }
+        });
+
+        // Banner Section
+        gsap.from(".banner-align > div", {
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            ease: "power2.out",
+            stagger: 0.2,
+            scrollTrigger: {
+                trigger: ".banner",
+                start: "top 30%",
+            }
+        });
+
+    </script>
 </body>
 
 </html>
