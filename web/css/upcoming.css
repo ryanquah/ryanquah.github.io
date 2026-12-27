@@ -348,6 +348,10 @@
         display: block;
     }
 
+    .pastpromopics.tablet .pastpromopic.right {
+        margin-top: 6vw;
+    }
+
     .pasttitle {
         text-align: center;
         margin: 8vw 0;
