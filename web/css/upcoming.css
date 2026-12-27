@@ -214,3 +214,64 @@
     bottom: -10px;
     left: 10px;
 }
+
+
+/* TABLET SIZE */
+
+@media (max-width: 1137px) {
+    .upcoming {
+        flex-direction: column;
+        gap: 12vw;
+        padding: 8vw;
+    }
+
+    .upcomingdetails {
+        align-items: center;
+        text-align: center;
+    }
+
+    .upcomingdetails h1,
+    .upcomingdetails h2,
+    .upcomingdetails p,
+    .upcomingdetails h3 {
+        width: 100%;
+        padding: 0;
+    }
+
+    .upcomingimg {
+        width: 85vw;
+        margin: 0 auto;
+    }
+
+}
+
+
+/* PHONE SIZE */
+
+@media (max-width: 766px) {
+    .herobanner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        margin: 50px 0 100px;
+    }
+
+    .herotitletop,
+    .herotitlebottom {
+        position: static;
+        width: 100%;
+        margin: 0;
+    }
+
+    .heroimgleft,
+    .heroimgright {
+        display: none;
+    }
+
+    .heroimgmiddle {
+        width: 90vw;
+    }
+
+
+}

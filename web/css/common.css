@@ -54,7 +54,9 @@
 
     /* ==Booking== */
     --text-field-border: rgb(229, 231, 222);
+    --text-field-check: rgb(229, 231, 222);
     --booking-background-colour: white;
+    --text-field-error: rgb(148, 0, 0);
 
 
 }

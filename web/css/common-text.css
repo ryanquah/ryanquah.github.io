@@ -48,7 +48,6 @@
     --nav-text: #FEF4D9;
     --nav-btn-text: #FEF4D9;
     --nav-sub-text: #FEF4D9;
-    --nav-selected-page-tab: #93918B;
 
     /* ==Text Field== */
     --textfield-text: #82878E;
@@ -162,9 +161,10 @@
     --nav-sub-text-size-tab: 15px;
     --nav-sub-text-size-mob: 15px;
 
-    --nav-selected-page-tab-size: 14px;
-    --nav-selected-page-tab-size-tab: 15px;
-    --nav-selected-page-tab-size-mob: 15px;
+    /* text-field */
+    --text-field-size: 15px;
+    --text-field-term-size: 14px;
+
 
     /* ===== Line Height ==== */
 
@@ -207,7 +207,6 @@
     --nav-text-line: 1;
     --nav-selected-page-line: 1;
     --nav-sub-text-line: 1;
-    --nav-selected-page-tab-line: 1;
 
 
     /* ==== Letter Spacing ==== */
@@ -221,7 +220,6 @@
     --nav-text-space: 1.1px;
     --nav-selected-page-space: 1.1px;
     --nav-sub-text-space: 1.1px;
-    --nav-selected-page-tab-space: 1.1px;
 
 }
 
@@ -250,8 +248,7 @@
 .nav-selected-page,
 .nav-sub-text,
 .quote-name,
-.quote-text,
-.nav-selected-page-tab {
+.quote-text {
     font-family: var(--font-heading);
     font-weight: normal;
 }
@@ -271,8 +268,7 @@ p,
 .review-banner-text,
 .nav-text,
 .nav-selected-page,
-.nav-sub-text,
-.nav-selected-page-tab {
+.nav-sub-text {
     text-transform: uppercase;
 }
 
@@ -463,22 +459,21 @@ p {
     letter-spacing: var(--nav-sub-text-space);
 }
 
-.nav-selected-page-tab {
-    color: var(--nav-selected-page-tab);
-    font-size: var(--nav-selected-page-tab-size);
-    line-height: var(--nav-selected-page-tab-line);
-    letter-spacing: var(--nav-selected-page-tab-space);
-}
-
 /* TEXT FIELD */
 .text-field {
     padding: 13px 14px;
     max-width: 450px;
     max-height: 48.6px;
     border: 2px solid var(--text-field-border);
+    font-size: var(--text-field-size);
+    font-family: var(--font-paragraph);
+    box-sizing: border-box;
 }
 
 
+.termstext {
+    font-size: var(--text-field-term-size);
+}
 
 
 /* Tablet Dimension */
@@ -593,10 +588,6 @@ p {
 
     .nav-selected-page {
         font-size: var(--nav-selected-page-size-tab);
-    }
-
-    .nav-selected-page-tab {
-        font-size: var(--nav-selected-page-tab-size-tab);
     }
 }
 
@@ -714,9 +705,5 @@ p {
 
     .nav-selected-page {
         font-size: var(--nav-selected-page-size-mob);
-    }
-
-    .nav-selected-page-tab {
-        font-size: var(--nav-selected-page-tab-size-mob);
     }
 }

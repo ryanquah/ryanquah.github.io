@@ -25,13 +25,24 @@
 
 }
 
-.heroimg {
+.heroimg,
+.heroimgmobile {
     position: relative;
 }
 
 .heroimg img {
 
     width: 42vw;
+}
+
+.herotext {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.heroimgmobile {
+    display: none;
 }
 
 /*==DECEMBER EDITION==*/
@@ -50,11 +61,22 @@
     align-items: center;
     justify-content: center;
     text-align: center;
+    gap: 16px;
 
+
+}
+
+.decemberedition p {
+    width: 60%;
+    margin: 0 auto;
 }
 
 
 /*==FOOD MENU==*/
+
+.fooddrink-img.tablet {
+    display: none;
+}
 
 .fullmenu {
     background-color: var(--background-color-section);
@@ -65,7 +87,7 @@
 .drinkitems {
     display: flex;
     align-items: center;
-    gap: 2vw;
+    gap: 3vw;
     padding: 8vw;
 }
 
@@ -93,6 +115,10 @@
     display: flex;
     justify-content: space-between;
     align-items: baseline;
+}
+
+.foodtitle.tablet {
+    display: none;
 }
 
 .foodtitle,
@@ -126,7 +152,7 @@
 
 .drinkitems {
     display: flex;
-    margin: 0 0 150px 0;
+    margin: 0 0 100px 0;
 }
 
 
@@ -134,7 +160,7 @@
 
 .title-section-end {
     overflow: hidden;
-    letter-spacing: 5.8vw;
+    letter-spacing: 5vw;
     line-height: 0.62;
 
 }
@@ -142,9 +168,13 @@
 .reviewcontent {
     text-align: center;
     max-width: 80%;
-    margin: 250px auto;
+    margin: 15vw auto;
+
 }
 
+.review-banner-text {
+    margin: 0 0 5vw;
+}
 
 .reviewer-photo {
     border-radius: 50%;
@@ -189,11 +219,123 @@
 }
 
 .checkbox {
-    max-width: 5px;
-    border-radius: 10px;
+    width: 20px;
+    height: 20px;
+}
+
+
+.textbutton {
+    text-align: center;
+}
+
+.booking .text-field {
+    width: 100%;
+}
+
+.field-error {
+    color: var(--text-field-error);
+    margin: 8px 0 0;
+}
+
+.text-field.field-invalid {
+    border-color: var(--text-field-error);
+}
+
+
+/* ==TABLET SIZE== */
+
+
+@media (max-width: 1280px) {
+
+    .herobanner {
+        padding: 5vw 10vw 10vw;
+    }
+
+    .fooddrink-img,
+    .foodtitle.desktop {
+        display: none
+    }
+
+
+    .fooddrink-img.tablet,
+    .foodtitle.tablet {
+        display: block;
+    }
+
+    .fooddrink-img.tablet .menuimg {
+        width: 70vw;
+    }
+
+    .fooditems,
+    .drinkitems {
+        flex-direction: column;
+
+    }
+
+    .foodtitle,
+    .drinktitle {
+        text-align: center;
+        margin: 30px 0 0;
+    }
 
 }
 
+@media (max-width: 1088px) {
+
+    .herobanner {
+        flex-direction: column;
+    }
+
+    .herotext {
+        text-align: center;
+        align-items: center;
+        width: 100%;
+        gap: 24px;
+    }
+
+
+    .heroimgmobile {
+        display: block;
+        width: 80vw;
+        margin: 0 auto;
+
+    }
+
+    .heroimgmobile img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .heroimg {
+        display: none;
+    }
+
+    .herotext h1 {
+        font-size: var(--title-main-size-mob);
+    }
+
+    .herotext p {
+        font-size: var(--paragraph-size-mob);
+    }
+}
+
+@media (max-width: 1040px) {
+
+    .decemberedition p {
+        width: 90%;
+    }
+
+    .decemberedition {
+        padding: 10vw;
+        gap: 24px;
+    }
+
+
+}
+
+
+/* ==PHONE SIZE==*/
 
 @media (max-width: 766px) {
     .booknow {

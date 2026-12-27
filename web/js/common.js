@@ -1,3 +1,8 @@
+
+
+
+
+
 const toggleButton = document.getElementById("menu-toggle");
 const menu = document.getElementById("mobile-menu");
 
@@ -11,6 +16,30 @@ toggleButton.addEventListener("click", () => {
     }
 });
 
+
+
+// Text-Field (Limited Specials page)
+
+document.querySelectorAll(".booking input[required]").forEach((field) => {
+    const error = document.createElement("p");
+    error.className = "field-error";
+    field.insertAdjacentElement("afterend", error);
+
+    field.addEventListener("blur", () => {
+        const empty = field.value.trim() === "";
+        error.textContent = empty ? "This field is required." : "";
+        field.classList.toggle("field-invalid", empty);
+    });
+
+    field.addEventListener("input", () => {
+        if (field.value.trim()) {
+            error.textContent = "";
+            field.classList.remove("field-invalid");
+        }
+    });
+});
+
+
 //Header animation
 gsap.from("header", {
     opacity: 0,
@@ -21,5 +50,6 @@ gsap.from("header", {
 
 
 //Basic Animation (section)
+
 
 
