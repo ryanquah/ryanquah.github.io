@@ -30,7 +30,7 @@
 }
 
 .heroimg img {
-    position: relative;
+
     width: 42vw;
 }
 
@@ -56,18 +56,100 @@
 
 /*==FOOD MENU==*/
 
-.fooditems {
-    display: flex;
+.fullmenu {
+    background-color: var(--background-color-section);
+    padding: 0 3vw;
 }
 
+.fooditems,
+.drinkitems {
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+    padding: 8vw;
+}
+
+
+.fooddrink-img {
+    position: relative;
+}
+
+.menuimg {
+    width: 35vw;
+}
+
+.menu-imgframe {
+
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    bottom: 10px;
+    left: 10px;
+
+}
+
+
+.menuitems {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.foodtitle,
+.drinktitle {
+    border-bottom: 2px solid var(--divider-line);
+}
+
+.foodright,
+.drinkleft {
+    flex: 1;
+}
+
+
+.foodright,
+.drinkleft {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+}
+
+.allmenuitems {
+    margin: 40px 0 10px;
+}
+
+.menudesc {
+    width: 85%;
+}
 
 /*==DRINKS MENU==*/
 
 .drinkitems {
     display: flex;
+    margin: 0 0 150px 0;
 }
 
+
 /*==REVIEW==*/
+
+.title-section-end {
+    overflow: hidden;
+    letter-spacing: 5.8vw;
+    line-height: 0.62;
+
+}
+
+.reviewcontent {
+    text-align: center;
+    max-width: 80%;
+    margin: 250px auto;
+}
+
+
+.reviewer-photo {
+    border-radius: 50%;
+}
+
 
 /*==BOOK NOW==*/
 
@@ -78,10 +160,50 @@
     background-repeat: no-repeat;
     outline: 1px solid var(--img-frame);
     outline-offset: -10px;
+    min-height: 60vw;
+
+
+    /* =Book Now Box= */
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 5vw 8vw;
 
 }
 
 .booking {
     background-color: var(--booking-background-colour);
-    width: 50%;
+    width: 41%;
+    padding: 2vw;
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+    min-height: 43vw;
+
+}
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox {
+    max-width: 5px;
+    border-radius: 10px;
+
+}
+
+
+@media (max-width: 766px) {
+    .booknow {
+        min-height: auto;
+        padding: 8vw;
+    }
+
+    .booking {
+        width: 100%;
+        padding: 6vw;
+        gap: 4vw;
+    }
 }
