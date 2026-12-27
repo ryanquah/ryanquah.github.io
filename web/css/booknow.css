@@ -1,0 +1,165 @@
+header {
+    position: absolute;
+    width: 100%;
+}
+
+/* ===== Banner ===== */
+.booking-hero {
+    background-image: url("../images/booknow/booknow-hero.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 461px;
+    padding-top: 121px;
+}
+
+.hero-text {
+    text-align: center;
+    padding: 0 80px;
+}
+
+.hero-text .paragraph {
+    margin-top: 30px;
+}
+
+/* ===== General inquiries ===== */
+.General-inquiries {
+    height: 520px;
+    padding: 128px 122px 140px;
+}
+
+/* Section headings */
+.Inquiries-title,
+.newsletter-title,
+.faq-intro-title {
+    color: var(--title-main);
+}
+
+.inquiries-Info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 55px;
+    padding-right: 100px;
+}
+
+.inquiries-Info .title-inquiry,
+.inquiries-Info .hyperlink-text {
+    margin-bottom: 15px;
+}
+
+.inquiries-Info .hyperlink-text {
+    color: var(--title-main);
+}
+
+/* ===== Booking form ===== */
+.reservation-section {
+    background-image: url("../images/booknow/reservation-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 10px;
+}
+
+.frame-box {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    height: 911px;
+    padding: 141px 111px;
+    border: 1px solid var(--btn-inverse-border);
+}
+
+.booking-card {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    width: 520px;
+    padding: 40px 35px;
+    background-color: var(--booking-background-colour);
+}
+
+.booking-card .eyebrow-booking {
+    color: var(--title-inquiry);
+}
+
+.booking-card .text-field {
+    height: 48px;
+}
+
+.consent {
+    font-family: var(--font-paragraph);
+    font-size: 13px;
+    color: var(--textfield-text);
+}
+
+/* ===== Newsletter ===== */
+.newsletter {
+    padding: 100px 70px 0;
+}
+
+.newsletter-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px;
+    background-color: var(--background-color-section);
+}
+
+.newsletter-title {
+    margin: 30px 0;
+}
+
+.newsletter-form {
+    display: flex;
+}
+
+.newsletter-form .text-field {
+    width: 450px;
+    height: 48px;
+    background-color: var(--textfield-background);
+    color: var(--title-main);
+    border-color: var(--btn-inverse-background-hover);
+}
+
+.orange-btn {
+    height: 48px;
+    padding: 0 40px;
+    text-transform: uppercase;
+    background-color: var(--nav-btn-background-normal);
+}
+
+.orange-btn:hover {
+    background-color: var(--nav-btn-background-hover);
+}
+
+/* ===== FAQ ===== */
+.faq {
+    display: flex;
+    gap: 100px;
+    padding: 110px 70px 100px;
+}
+
+.faq-intro {
+    width: 470px;
+}
+
+.faq-intro .paragraph {
+    margin: 25px 0 30px;
+}
+
+.faq-list {
+    flex: 1;
+    border-top: 1px solid var(--textfield-border);
+}
+
+.faq-row,
+.faq-item {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--textfield-border);
+}
+
+.faq-question {
+    margin-bottom: 20px;
+}
