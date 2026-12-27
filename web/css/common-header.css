@@ -30,6 +30,7 @@ header {
     color: var(--nav-selected-page);
 }
 
+
 .btn-nav .nav-text.nav-selected-page {
     color: var(--nav-text);
 }
@@ -45,8 +46,6 @@ header {
 }
 
 /* === Submenu === */
-
-.has-submenu {}
 
 .submenu {
     opacity: 0;
@@ -88,6 +87,10 @@ header {
 
 .submenu-desk {
     display: none;
+}
+
+.nav-sub-text .nav-selected-desk-page {
+    color: var(--nav-selected-page);
 }
 
 
@@ -193,7 +196,8 @@ header {
         color: var(--nav-selected-page);
     }
 
-    .nav-sub-text {
+    .nav-sub-text,
+    .nav-selected-page-tab {
         padding: 10px;
         margin: 10px;
         margin: 0;
