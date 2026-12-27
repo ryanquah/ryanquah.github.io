@@ -5,11 +5,11 @@
 }
 
 .drinks-hero-text {
-    max-width: 600px;
     padding: 0 80px;
 }
 
 .drinks-hero-title {
+    max-width: 600px;
     margin-top: 16px;
     margin-bottom: 24px;
     color: var(--title-main);
@@ -43,8 +43,17 @@
     flex: 1;
 }
 
+.special-card img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.special-card img {
+    width: 100%;
+    object-fit: cover;
+}
+
 .short-img {
-    width: 410px;
     height: 304px;
     object-fit: cover;
 }
@@ -57,13 +66,9 @@
     margin: 10px 0;
 }
 
-.dessert-card .item-text {
-    margin-top: 14px;
-}
-
 .menu-line {
     height: 3px;
-    margin-top: 24px;
+    margin: 23px 0 52px;
     border-top: 1px solid var(--divider-line);
     border-bottom: 1px solid var(--divider-line);
 }
@@ -78,7 +83,6 @@
     display: flex;
     flex-direction: column;
     gap: 30px;
-    margin-top: 55px;
 }
 
 .beverages {
@@ -91,16 +95,15 @@
 
 .beverages-list {
     flex: 1;
-    margin-top: 9px;
 }
 
-.beverages-list .item-text {
-    margin-top: 5px;
+.menu-item-top {
+    margin-bottom: 5px;
 }
 
 .beverages-images {
     display: flex;
-    gap: 60px;
+    gap: 30px;
 }
 
 .image-frame {
@@ -135,19 +138,22 @@
 }
 
 .cocktails-title {
-    margin-top: 14px;
+    margin: 14px 0 22px;
 }
 
 .cocktails-text {
     max-width: 620px;
-    margin-top: 20px;
+}
+
+.cocktails-wrap {
+    overflow: hidden;
 }
 
 .cocktail-gallery {
     display: flex;
     gap: 66px;
     margin-top: 70px;
-    margin-left: -171px;
+    margin-left: -170px;
 }
 
 .cocktail-small {
@@ -168,16 +174,19 @@
 .dessert-cards {
     display: flex;
     flex-wrap: wrap;
-    gap: 80px 57px;
-    margin-top: 60px;
+    justify-content: space-between;
+    gap: 80px 30px;
 }
 
-.dessert-card {
-    width: 392px 157px;
+.dessert-card img {
+    width: 100%;
+    height: 157px;
+    object-fit: cover;
 }
 
 .dessert-card .menu-item-top {
     margin-top: 36px;
+    margin-bottom: 14px;
 }
 
 .foodmenu-banner {
@@ -217,17 +226,14 @@
     }
 
     .special-card img {
-        width: 100%;
         height: 337px;
-        object-fit: cover;
     }
 
-    .dessert-card {
-        width: 314px;
+    .dessert-and-coffee {
+        padding: 77px 115px;
     }
 
     .dessert-card img {
-        width: 314px;
         height: 126px;
     }
 
@@ -261,9 +267,12 @@
         padding: 95px 0;
     }
 
+    .menu-line {
+        margin: 17px 0 25px;
+    }
+
     .menu-items {
         gap: 20px;
-        margin-top: 30px;
     }
 
     .beverages-images {
@@ -304,7 +313,7 @@
     }
 
     .dessert-cards {
-        gap: 90px 41px;
+        gap: 90px 30px;
     }
 
     .banner-frame {
