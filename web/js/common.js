@@ -49,15 +49,6 @@ gsap.from("header", {
 });
 
 
-// Marquee on Homepage (Culinary Bliss Corner)
-
-gsap.to(".culinary-marquee-track", {
-    xPercent: -33.333,
-    duration: 20,
-    repeat: -1,
-    ease: "none"
-});
-
 
 //Basic Animation (section)
 
