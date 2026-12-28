@@ -33,12 +33,8 @@ footer {
     margin-bottom: 15px;
 }
 
-.footer-column ul {
-    list-style: none;
-    padding-left: 0;
-}
-
 .footer-column li {
+    display: block;
     padding: 7.5px 0;
 }
 
@@ -52,7 +48,6 @@ footer {
 
 .footer-column a {
     display: block;
-    text-decoration: none;
     font-size: 19px;
     line-height: 26px;
 }
@@ -74,6 +69,8 @@ footer {
 
 .footer-icons img {
     width: 18px;
+    height: 18px;
+    object-fit: contain;
 }
 
 .footer-bottom {
@@ -113,7 +110,6 @@ footer {
     }
 
     .footer-bottom {
-        border-top: 1px solid var(--paragraph-color);
         padding-top: 25px;
         padding-bottom: 25px;
     }
