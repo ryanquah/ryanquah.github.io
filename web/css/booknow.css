@@ -226,3 +226,92 @@ header {
         padding: 25px 0;
     }
 }
+
+/* Mobile */
+@media (max-width: 766px) {
+    .booking-hero {
+        height: 461px;
+        padding-top: 120px;
+    }
+
+    .General-inquiries {
+        padding: 55px 0 65px;
+        margin: 0 20px;
+    }
+
+    .inquiries-Info {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 25px;
+    }
+
+    .inquiries-Info div {
+        min-width: 200px;
+    }
+
+    .inquiries-Info .hyperlink-text {
+        margin-top: 8px;
+        margin-bottom: 0px;
+    }
+
+    .frame-box {
+        height: auto;
+        padding: 30px 9px;
+    }
+
+    .booking-card {
+        gap: 12px;
+        width: 100%;
+        padding: 50px 25px;
+    }
+
+    .booking-card .text-field {
+        width: 100%;
+        max-width: none;
+        height: 44px;
+        padding: 11px 12px;
+        border-width: 1px;
+    }
+
+    .booking-card br {
+        display: none;
+    }
+
+    .newsletter {
+        padding: 60px 24px 0;
+    }
+
+    .newsletter-box {
+        display: block;
+        padding: 36px 24px 42px;
+    }
+
+    .newsletter-title {
+        margin: 20px 0 25px;
+    }
+
+    .newsletter-form {
+        margin-top: 40px;
+    }
+
+    .newsletter-form .text-field {
+        flex: 1;
+        width: 100px;
+        max-width: 327px;
+    }
+
+    .faq {
+        flex-direction: column;
+        gap: 40px;
+        padding: 40px 24px 100px;
+    }
+
+    .faq-intro {
+        width: auto;
+    }
+
+    .faq-row,
+    .faq-item {
+        padding: 32px 0;
+    }
+}
