@@ -11,19 +11,15 @@ header {
     align-items: center;
     text-align: center;
     height: 611px;
-    padding-top: 140px;
+    padding-top: 121px;
     background-image: url("../images/foodmenu/food-hero.jpg");
     background-size: cover;
     background-position: center;
 }
 
-.menu-hero-subtitle {
-    margin-top: 28px;
-}
-
 .menu-hero-text {
     max-width: 540px;
-    margin-top: 40px;
+    margin-top: 29px;
 }
 
 .menu-signature {
@@ -109,7 +105,7 @@ header {
     display: flex;
     gap: 118px;
     margin: 0 123px;
-    padding: 150px 0;
+    padding: 160px 0 140px;
 }
 
 .starters-images {
@@ -147,7 +143,8 @@ header {
 }
 
 .menu-appetizers {
-    padding: 0 123px 150px 123px;
+    padding: 0 0 150px;
+    margin: 0 123px;
 }
 
 .appetizer-columns {
@@ -232,15 +229,11 @@ header {
 @media (max-width: 1280px) {
     .menu-hero {
         height: 513px;
-        padding-top: 125px;
-    }
-
-    .menu-hero-subtitle {
-        margin-top: 0;
+        padding-top: 120px;
     }
 
     .menu-hero-text {
-        margin-top: 20px;
+        margin-top: 22px;
     }
 
     .menu-signature {
@@ -286,7 +279,7 @@ header {
     .menu-starters {
         gap: 30px;
         margin: 0 30px;
-        padding: 95px 0;
+        padding: 160px 0 95px;
     }
 
     .starters-images {
@@ -421,7 +414,7 @@ header {
 
     .menu-starters {
         margin: 0 10px;
-        padding: 65px 0;
+        padding: 130px 0 65px;
     }
 
     .starters-images {
