@@ -183,7 +183,7 @@ header {
         min-width: 400px;
     }
 
-    .inquiries-info .hyperlink-text {
+    .hyperlink-text {
         margin-top: 10px;
         margin-bottom: 6px;
     }
@@ -273,7 +273,7 @@ header {
         min-width: 200px;
     }
 
-    .inquiries-info .hyperlink-text {
+    .hyperlink-text {
         margin-top: 8px;
         margin-bottom: 0px;
     }
