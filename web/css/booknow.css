@@ -286,6 +286,7 @@ header {
     .booking-card {
         gap: 12px;
         width: 100%;
+        height: auto;
         padding: 50px 25px;
     }
 
