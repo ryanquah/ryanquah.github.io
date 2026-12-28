@@ -155,6 +155,28 @@
 
 /* ==CHEFS==*/
 
+/* Moving marquee */
+
+.culinary-marquee {
+    width: 100%;
+    overflow: hidden;
+    border-top: 2px solid var(--title-animation);
+    border-bottom: 2px solid var(--title-animation);
+    margin: 0 0 5vw;
+}
+
+.culinary-marquee-track {
+    display: flex;
+    width: max-content;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.culinary-marquee-track span {
+    padding-right: 5vw;
+}
+
+
 .chefteam {
     padding: 2vw 4vw;
 }

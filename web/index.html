@@ -268,8 +268,11 @@
         </a>
     </div>
 
-    <div>
-        <h1 class="title-animation"> CULINARY BLISS CORNER </h1>
+    <div class="culinary-marquee">
+        <h1 class="title-animation culinary-marquee-track">
+            <span>CULINARY BLISS CORNER</span><span aria-hidden="true">CULINARY BLISS CORNER</span><span
+                aria-hidden="true">CULINARY BLISS CORNER</span>
+        </h1>
     </div>
 
     <section class=" chefteam">
@@ -437,6 +440,16 @@
                 stagger: 1,
             },
             opacity: 0
+        });
+
+
+        // Marquee on Homepage (Culinary Bliss Corner)
+
+        gsap.to(".culinary-marquee-track", {
+            xPercent: -33.333,
+            duration: 20,
+            repeat: -1,
+            ease: "none"
         });
     </script>
 
