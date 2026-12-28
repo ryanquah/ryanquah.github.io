@@ -104,7 +104,6 @@
     width: 100%;
     position: relative;
 
-
 }
 
 .upcomingimg .imgframe {
@@ -182,6 +181,10 @@
     margin-top: 18vw;
 }
 
+.pastpromopics.tablet {
+    display: none;
+}
+
 
 /* ==CHEF IN CHARGE ==*/
 
@@ -218,6 +221,56 @@
 
 /* TABLET SIZE */
 
+
+@media (max-width:1165px) {
+    .pastpromopics {
+        display: none;
+    }
+}
+
+@media (max-width: 1165px) and (min-width: 767px) {
+
+
+
+    .pastpromopics.tablet {
+        display: flex;
+        gap: 0;
+    }
+
+    .pastpromopics.tablet .pastpromopic {
+        flex: 0 0 65%;
+    }
+
+    /* The cake is first/low; the plate photo is behind it on the right. */
+    .pastpromopics.tablet .right {
+        order: 1;
+        margin-top: 18vw;
+        z-index: 2;
+    }
+
+    .pastpromopics.tablet .left {
+        order: 2;
+        margin-left: -20vw;
+        z-index: 1;
+    }
+
+    .past-imgframeup {
+        position: absolute;
+        top: -10px;
+        right: -10px;
+        bottom: 10px;
+        left: 10px;
+    }
+
+    .past-imgframe {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        bottom: -10px;
+        left: -10px;
+    }
+}
+
 @media (max-width: 1137px) {
     .upcoming {
         flex-direction: column;
@@ -243,6 +296,24 @@
         margin: 0 auto;
     }
 
+
+    .upcomingimg img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 827px) {
+    .chefincharge {
+        flex-direction: column;
+        width: 83%;
+        margin: 0 auto;
+    }
+
+    .chefdetails {
+        margin: 0 0 5vw;
+    }
 }
 
 
@@ -273,5 +344,17 @@
         width: 90vw;
     }
 
+    .pastpromopics.tablet {
+        display: block;
+    }
+
+    .pastpromopics.tablet .pastpromopic.right {
+        margin-top: 6vw;
+    }
+
+    .pasttitle {
+        text-align: center;
+        margin: 8vw 0;
+    }
 
 }
