@@ -28,7 +28,7 @@ header {
 /* ===== General inquiries ===== */
 .general-inquiries {
     height: 520px;
-    padding: 128px 122px 140px;
+    padding: 120px 123px 150px;
 }
 
 /* Section headings */
@@ -41,11 +41,11 @@ header {
 .inquiries-info {
     display: flex;
     justify-content: space-between;
-    margin-top: 55px;
-    padding-right: 100px;
+    margin-top: 50px;
+    padding-right: 190px;
 }
 
-.inquiries-info .hyperlink-text {
+.hyperlink-text {
     margin-top: 15px;
     margin-bottom: 15px;
     color: var(--inquiries-info);
@@ -62,17 +62,17 @@ header {
 .frame-box {
     display: flex;
     justify-content: flex-end;
-    align-items: flex-start;
     height: 911px;
-    padding: 141px 111px;
+    padding: 140px 112px;
     border: 1px solid var(--btn-inverse-border);
 }
 
 .booking-card {
     display: flex;
     flex-direction: column;
-    gap: 23px;
+    gap: 25px;
     width: 520px;
+    height: 630px;
     padding: 40px 35px;
     background-color: var(--booking-background-colour);
 }
@@ -117,13 +117,12 @@ header {
     height: 48px;
     background-color: var(--textfield-background);
     color: var(--title-main);
-    border-color: var(--btn-inverse-background-hover);
+    border-color: var(--text-field-border);
 }
 
 .orange-btn {
     height: 48px;
-    padding: 0 40px;
-    text-transform: uppercase;
+    width: 147px;
     background-color: var(--nav-btn-background-normal);
 }
 
@@ -210,6 +209,12 @@ header {
 
     .newsletter-form .text-field {
         width: 327px;
+        height: 44px;
+    }
+
+    .orange-btn {
+        width: 150px;
+        height: 44px;
     }
 
     .faq {
@@ -312,17 +317,12 @@ header {
         margin-top: 40px;
     }
 
-    .newsletter-form .text-field {
-        flex: 1;
-        width: 100px;
-        max-width: 327px;
-    }
 
     .faq {
         padding: 40px 24px 100px;
     }
 
     .faq-item {
-        padding: 32px 0;
+        padding: 25px 0;
     }
 }
