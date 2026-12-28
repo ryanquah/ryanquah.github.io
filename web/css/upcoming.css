@@ -226,6 +226,10 @@
     .pastpromopics {
         display: none;
     }
+
+    .upcomingdetails h2 {
+        width: 100%;
+    }
 }
 
 @media (max-width: 1165px) and (min-width: 767px) {
