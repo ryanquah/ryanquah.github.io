@@ -218,7 +218,6 @@ header {
 }
 
 .menu-drinks .btn-common {
-    display: block;
     margin-top: 22px;
     padding: 19px 30px;
     text-transform: none;
@@ -305,7 +304,8 @@ header {
     }
 
     .menu-appetizers {
-        padding: 0 30px 95px 30px;
+        margin: 0 30px;
+        padding: 0 0 95px;
     }
 
     .appetizer-columns {
