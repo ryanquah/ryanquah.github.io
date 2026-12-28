@@ -15,11 +15,11 @@
     color: var(--title-main);
 }
 
-.drinks-hero-paragraph {
+.drinks-hero-description {
     max-width: 420px;
 }
 
-.specials {
+.seasonal-specials {
     padding: 150px 123px;
     background-color: var(--background-color-section);
 }
@@ -34,7 +34,7 @@
     color: var(--title-main);
 }
 
-.special-cards {
+.all-special-cards {
     display: flex;
     gap: 30px;
 }
@@ -48,17 +48,12 @@
     object-fit: cover;
 }
 
-.special-card img {
-    width: 100%;
-    object-fit: cover;
-}
-
 .short-img {
     height: 304px;
     object-fit: cover;
 }
 
-.special-type {
+.special-eyebrow {
     margin-top: 22px;
 }
 
@@ -66,7 +61,7 @@
     margin: 10px 0;
 }
 
-.menu-line {
+.divider-line {
     height: 3px;
     margin: 23px 0 52px;
     border-top: 1px solid var(--divider-line);
@@ -77,9 +72,10 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin-bottom: 5px;
 }
 
-.menu-items {
+.beverages-item {
     display: flex;
     flex-direction: column;
     gap: 30px;
@@ -95,10 +91,6 @@
 
 .beverages-list {
     flex: 1;
-}
-
-.menu-item-top {
-    margin-bottom: 5px;
 }
 
 .beverages-images {
@@ -141,7 +133,7 @@
     margin: 14px 0 22px;
 }
 
-.cocktails-text {
+.cocktails-description {
     max-width: 620px;
 }
 
@@ -171,7 +163,7 @@
     background-color: var(--background-color-section);
 }
 
-.dessert-cards {
+.all-dessert-cards {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -221,7 +213,7 @@
         width: 652px;
     }
 
-    .special-cards {
+    .all-special-cards {
         justify-content: center;
     }
 
@@ -253,7 +245,7 @@
         margin-bottom: 22px;
     }
 
-    .specials {
+    .seasonal-specials {
         padding: 150px 90px;
     }
 
@@ -267,11 +259,11 @@
         padding: 95px 0;
     }
 
-    .menu-line {
+    .divider-line {
         margin: 17px 0 25px;
     }
 
-    .menu-items {
+    .beverages-item {
         gap: 20px;
     }
 
@@ -312,7 +304,7 @@
         height: 304px;
     }
 
-    .dessert-cards {
+    .all-dessert-cards {
         gap: 90px 30px;
     }
 
@@ -367,11 +359,11 @@
         margin: 100px auto;
     }
 
-    .specials {
+    .seasonal-specials {
         padding: 70px 20px;
     }
 
-    .special-cards {
+    .all-special-cards {
         flex-direction: column;
         gap: 50px;
     }
@@ -405,7 +397,7 @@
         padding: 65px 0;
     }
 
-    .cocktails-text {
+    .cocktails-description {
         padding: 0 20px;
     }
 
@@ -435,11 +427,11 @@
         padding: 102px 77px;
     }
 
-    .menu-line {
+    .divider-line {
         margin: 15px 0 20px;
     }
 
-    .dessert-cards {
+    .all-dessert-cards {
         gap: 70px;
     }
 
