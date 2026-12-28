@@ -26,26 +26,26 @@ header {
 }
 
 /* ===== General inquiries ===== */
-.General-inquiries {
+.general-inquiries {
     height: 520px;
     padding: 128px 122px 140px;
 }
 
 /* Section headings */
-.Inquiries-title,
+.inquiries-title,
 .newsletter-title,
 .faq-intro-title {
     color: var(--title-main);
 }
 
-.inquiries-Info {
+.inquiries-info {
     display: flex;
     justify-content: space-between;
     margin-top: 55px;
     padding-right: 100px;
 }
 
-.inquiries-Info .hyperlink-text {
+.inquiries-info .hyperlink-text {
     margin-top: 15px;
     margin-bottom: 15px;
     color: var(--inquiries-info);
@@ -151,7 +151,6 @@ header {
     border-top: 1px solid var(--textfield-border);
 }
 
-.faq-row,
 .faq-item {
     padding: 20px 0;
     border-bottom: 1px solid var(--textfield-border);
@@ -168,24 +167,24 @@ header {
         padding-top: 120px;
     }
 
-    .General-inquiries {
+    .general-inquiries {
         height: auto;
         padding: 80px 0px 95px;
         margin: 0 30px;
     }
 
-    .inquiries-Info {
+    .inquiries-info {
         flex-wrap: wrap;
         gap: 30px;
         padding-right: 0;
     }
 
-    .inquiries-Info div {
+    .inquiries-info div {
         flex: 1;
         min-width: 400px;
     }
 
-    .inquiries-Info .hyperlink-text {
+    .inquiries-info .hyperlink-text {
         margin-top: 10px;
         margin-bottom: 6px;
     }
@@ -221,7 +220,6 @@ header {
         width: 396px;
     }
 
-    .faq-row,
     .faq-item {
         padding: 25px 0;
     }
@@ -255,22 +253,22 @@ header {
         padding-top: 120px;
     }
 
-    .General-inquiries {
+    .general-inquiries {
         padding: 55px 0 65px;
         margin: 0 20px;
     }
 
-    .inquiries-Info {
+    .inquiries-info {
         flex-direction: column;
         gap: 20px;
         margin-top: 25px;
     }
 
-    .inquiries-Info div {
+    .inquiries-info div {
         min-width: 200px;
     }
 
-    .inquiries-Info .hyperlink-text {
+    .inquiries-info .hyperlink-text {
         margin-top: 8px;
         margin-bottom: 0px;
     }
@@ -303,7 +301,6 @@ header {
     }
 
     .newsletter-box {
-        display: block;
         padding: 36px 24px 42px;
     }
 
@@ -322,16 +319,9 @@ header {
     }
 
     .faq {
-        flex-direction: column;
-        gap: 40px;
         padding: 40px 24px 100px;
     }
 
-    .faq-intro {
-        width: auto;
-    }
-
-    .faq-row,
     .faq-item {
         padding: 32px 0;
     }
