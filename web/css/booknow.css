@@ -227,6 +227,27 @@ header {
     }
 }
 
+@media (max-width: 1177px) {
+    .newsletter-box {
+        display: block;
+        padding: 50px 40px;
+    }
+
+    .newsletter-form {
+        margin-top: 30px;
+    }
+
+    .faq {
+        flex-direction: column;
+        gap: 40px;
+        padding: 70px 50px;
+    }
+
+    .faq-intro {
+        width: auto;
+    }
+}
+
 /* Mobile */
 @media (max-width: 766px) {
     .booking-hero {
