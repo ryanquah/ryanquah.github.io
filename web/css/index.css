@@ -258,6 +258,11 @@
 }
 
 @media (max-width: 1370px) {
+
+    .herotitle {
+        max-width: 100%;
+    }
+
     .heroleftdetails {
         flex-wrap: wrap;
         padding: 0;
@@ -325,12 +330,16 @@
     }
 }
 
-/* ==PHONE SIZE== */
-
-@media (max-width: 766px) {
+@media (max-width: 999px) {
     .herobanner {
         flex-direction: column;
     }
+}
+
+
+/* ==PHONE SIZE== */
+
+@media (max-width: 766px) {
 
     .feature-cards {
         flex-direction: column;
