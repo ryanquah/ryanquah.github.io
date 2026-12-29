@@ -166,13 +166,12 @@
 .all-dessert-cards {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
     gap: 80px 30px;
 }
 
 .dessert-card {
     flex: 1;
-    min-width: 300px;
+    min-width: 315px;
 }
 
 .dessert-card img {
@@ -325,6 +324,10 @@
 
 
 @media (max-width: 1060px) {
+    .dessert-card {
+        min-width: 230px;
+    }
+
     .dessert-and-coffee {
         padding: 92px 30px;
     }
@@ -440,6 +443,7 @@
     }
 
     .all-dessert-cards {
+        flex-direction: column;
         gap: 70px;
     }
 
