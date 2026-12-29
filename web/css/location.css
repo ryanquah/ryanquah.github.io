@@ -154,6 +154,10 @@
     margin-bottom: 20px;
 }
 
+.open-hours .title-main {
+    margin: 0px 35px;
+}
+
 .open-details {
     display: flex;
     flex-direction: column;
@@ -252,6 +256,10 @@
 
     .access-points p {
         max-width: 65%;
+    }
+
+    .access-points br {
+        display: none;
     }
 
     /* === Open Hours === */

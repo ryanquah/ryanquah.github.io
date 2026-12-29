@@ -81,6 +81,10 @@ header {
     color: var(--nav-selected-page);
 }
 
+.has-submenu>a .nav-text::after {
+    content: " ▾";
+}
+
 .submenu-tab {
     display: none;
 }
