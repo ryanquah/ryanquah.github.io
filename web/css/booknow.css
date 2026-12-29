@@ -118,16 +118,7 @@ header {
     background-color: var(--textfield-background);
     color: var(--title-main);
     border-color: var(--text-field-border);
-}
-
-.orange-btn {
-    height: 48px;
-    width: 147px;
-    background-color: var(--nav-btn-background-normal);
-}
-
-.orange-btn:hover {
-    background-color: var(--nav-btn-background-hover);
+    border-right: none;
 }
 
 /* ===== FAQ ===== */
@@ -163,7 +154,6 @@ header {
 @media (max-width: 1280px) {
     .booking-hero {
         height: 306px;
-        padding-top: 120px;
     }
 
     .general-inquiries {
@@ -212,11 +202,6 @@ header {
         height: 44px;
     }
 
-    .orange-btn {
-        width: 150px;
-        height: 44px;
-    }
-
     .faq {
         padding: 102px 100px 100px;
     }
@@ -255,7 +240,6 @@ header {
 @media (max-width: 766px) {
     .booking-hero {
         height: 461px;
-        padding-top: 120px;
     }
 
     .general-inquiries {
@@ -291,7 +275,6 @@ header {
     }
 
     .booking-card .text-field {
-        width: 100%;
         max-width: none;
         height: 44px;
         padding: 11px 12px;
@@ -321,9 +304,5 @@ header {
 
     .faq {
         padding: 40px 24px 100px;
-    }
-
-    .faq-item {
-        padding: 25px 0;
     }
 }

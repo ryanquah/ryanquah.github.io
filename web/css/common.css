@@ -141,6 +141,29 @@ button {
     padding: 17px 40px;
 }
 
+/* Subscribe button */
+.btn-subscribe {
+    padding: 0 40px;
+    background-color: var(--nav-btn-background-normal);
+}
+
+.btn-subscribe:hover {
+    background-color: var(--nav-btn-background-hover);
+}
+
+/* Contact Us button */
+.btn-contact {
+    background-color: var(--nav-btn-background-normal);
+}
+
+.btn-contact:hover {
+    background-color: var(--nav-btn-background-hover);
+}
+
+.btn-drinks {
+    margin-top: 22px;
+}
+
 .imgframe {
     outline: 1px solid var(--img-frame);
 }
@@ -167,4 +190,8 @@ button {
 
 /* Mobile Dimension */
 
-@media (max-width: 766px) {}
+@media (max-width: 766px) {
+    .btn-our-menu {
+        margin-top: 20px;
+    }
+}
