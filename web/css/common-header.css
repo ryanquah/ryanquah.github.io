@@ -123,11 +123,10 @@ header {
 
     .menu-toggle {
         display: block;
-        position: fixed;
+        position: absolute;
         top: 30px;
         right: 48px;
         z-index: 11;
-        border: 0;
         background: transparent;
         color: var(--menu-button);
         font-size: 30px;
