@@ -359,3 +359,11 @@
         width: 70vw;
     }
 }
+
+@media (max-width: 500px) {
+    .titlequoteimg {
+        height: 35px;
+        width: auto;
+        vertical-align: middle;
+    }
+}
