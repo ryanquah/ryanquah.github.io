@@ -33,18 +33,19 @@
 }
 
 .main-top .eyebrow-heading {
-    padding-bottom: 35px;
+    padding-bottom: 25px;
 }
 
 .main-bottom p {
     border-top: 3px double var(--divider-line);
     /* two lines*/
-    padding-top: 35px;
+    padding-top: 15px;
+    margin-top: 15px;
 }
 
 .main-content p {
     max-width: 560px;
-    margin-bottom: 35px;
+    margin-bottom: 20px;
 }
 
 /* === Experience === */
