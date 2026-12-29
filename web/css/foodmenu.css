@@ -6,18 +6,22 @@ header {
 /* Desktop Dimension */
 .menu-hero {
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-    height: 611px;
+    min-height: 611px;
     padding-top: 121px;
     background-image: url("../images/foodmenu/food-hero.jpg");
     background-size: cover;
     background-position: center;
 }
 
+.menu-hero div {
+    padding: 0 20px;
+}
+
 .menu-hero-text {
+    display: inline-block;
     max-width: 540px;
     margin-top: 29px;
 }
@@ -220,7 +224,7 @@ header {
 /* Tablet Dimension */
 @media (max-width: 1280px) {
     .menu-hero {
-        height: 513px;
+        min-height: 513px;
         padding-top: 120px;
     }
 
