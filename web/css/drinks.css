@@ -461,7 +461,7 @@
         display: block;
     }
 
-    .item-price {
+    .dessert-top .item-price {
         margin-top: 20px;
         margin-bottom: 10px;
     }
