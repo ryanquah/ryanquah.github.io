@@ -172,13 +172,14 @@ header {
     }
 
     .frame-box {
-        height: 731px;
+        min-height: 731px;
         padding: 85px 20px;
     }
 
     .booking-card {
         gap: 20px;
         width: 420px;
+        min-height: auto;
         padding: 40px 30px;
     }
 
@@ -253,7 +254,7 @@ header {
     }
 
     .frame-box {
-        height: auto;
+        min-height: auto;
         padding: 30px 9px;
     }
 
