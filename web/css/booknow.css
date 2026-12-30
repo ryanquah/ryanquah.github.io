@@ -296,3 +296,15 @@ header {
         padding: 40px 24px 100px;
     }
 }
+
+/* Small phones */
+@media (max-width: 420px) {
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-form .text-field {
+        width: auto;
+        border-right: 2px solid var(--text-field-border);
+    }
+}
