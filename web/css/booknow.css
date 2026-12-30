@@ -9,16 +9,15 @@ header {
     background-size: cover;
     background-position: center;
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
-    height: 461px;
+    min-height: 461px;
     padding-top: 121px;
 }
 
 .hero-text {
     text-align: center;
-    padding: 0 80px;
+    padding: 0 20px;
 }
 
 .hero-text .paragraph {
@@ -27,7 +26,7 @@ header {
 
 /* ===== General inquiries ===== */
 .general-inquiries {
-    height: 520px;
+    min-height: 520px;
     padding: 120px 123px 150px;
 }
 
@@ -40,9 +39,13 @@ header {
 
 .inquiries-info {
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
     margin-top: 50px;
-    padding-right: 190px;
+}
+
+.inquiries-info div {
+    flex: 1;
 }
 
 .hyperlink-text {
@@ -62,7 +65,7 @@ header {
 .frame-box {
     display: flex;
     justify-content: flex-end;
-    height: 911px;
+    min-height: 911px;
     padding: 140px 112px;
     border: 1px solid var(--btn-inverse-border);
 }
@@ -72,7 +75,7 @@ header {
     flex-direction: column;
     gap: 25px;
     width: 520px;
-    height: 630px;
+    min-height: 630px;
     padding: 40px 35px;
     background-color: var(--booking-background-colour);
 }
@@ -152,9 +155,6 @@ header {
 
 /* Tablet */
 @media (max-width: 1280px) {
-    .booking-hero {
-        height: 306px;
-    }
 
     .general-inquiries {
         height: auto;
@@ -162,14 +162,7 @@ header {
         margin: 0 30px;
     }
 
-    .inquiries-info {
-        flex-wrap: wrap;
-        gap: 30px;
-        padding-right: 0;
-    }
-
     .inquiries-info div {
-        flex: 1;
         min-width: 400px;
     }
 
@@ -238,9 +231,6 @@ header {
 
 /* Mobile */
 @media (max-width: 766px) {
-    .booking-hero {
-        height: 461px;
-    }
 
     .general-inquiries {
         padding: 55px 0 65px;
@@ -300,7 +290,6 @@ header {
     .newsletter-form {
         margin-top: 40px;
     }
-
 
     .faq {
         padding: 40px 24px 100px;

@@ -66,7 +66,12 @@ header {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    width: 370px;
+    flex: 1;
+    max-width: 370px;
+}
+
+.dish-card img {
+    width: 100%;
 }
 
 .dish-card .item-name {
@@ -121,20 +126,21 @@ header {
     position: relative;
 }
 
-.frame-box {
-    position: absolute;
-    left: 10px;
-    width: 300px;
-    height: 509px;
-    border: 1px solid var(--btn-inverse-border);
+.image-frame img {
+    min-width: 310px;
 }
 
-.frame-up {
+.frame-box {
+    position: absolute;
     top: -10px;
+    right: -10px;
+    bottom: 10px;
+    left: 10px;
 }
 
 .frame-down {
     top: 10px;
+    bottom: -10px;
 }
 
 .starters-list {
@@ -195,7 +201,7 @@ header {
 .menu-drinks {
     display: flex;
     align-items: center;
-    height: 800px;
+    min-height: 800px;
     padding: 15px 123px 0 123px;
     background-image: url("../images/foodmenu/drinks&dessert-banner.jpg");
     background-size: cover;
@@ -249,15 +255,6 @@ header {
         margin-top: 56px;
     }
 
-    .dish-card {
-        flex: 1;
-        width: auto;
-    }
-
-    .dish-card img {
-        width: 100%;
-    }
-
     .divider-line {
         height: 3px;
         margin-top: 17px;
@@ -283,14 +280,9 @@ header {
     }
 
     .image-frame img {
-        width: 282px;
+        min-width: 225px;
         height: 380px;
         object-fit: cover;
-    }
-
-    .frame-box {
-        width: 282px;
-        height: 380px;
     }
 
     .starters-list {
@@ -366,9 +358,6 @@ header {
         margin-top: 60px;
     }
 
-    .dish-card {
-        width: 370px;
-    }
 }
 
 /* Mobile Dimension */
@@ -409,22 +398,21 @@ header {
     }
 
     .starters-images {
+        justify-content: center;
         gap: 30px;
         padding-right: 10px;
     }
 
     .image-frame {
         flex: 1;
+        min-width: auto;
+        max-width: 353px;
     }
 
     .image-frame img {
         width: 100%;
+        min-width: auto;
         height: auto;
-    }
-
-    .frame-box {
-        width: 100%;
-        height: 100%;
     }
 
 

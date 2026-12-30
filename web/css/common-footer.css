@@ -123,6 +123,10 @@ footer {
         width: auto;
     }
 
+    .footer-brand br {
+        display: none;
+    }
+
     .title-footer {
         margin-bottom: 15px;
     }
